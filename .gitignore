@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+research/extracts_old/
+research/extracts_new/
