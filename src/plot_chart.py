@@ -55,6 +55,11 @@ OFFSET_CANDIDATES = [
     (9, 8), (-9, 8), (9, -8), (-9, -8),
     (0, 11), (0, -11), (13, 0), (-13, 0),
     (15, 14), (-15, 14), (15, -14), (-15, -14),
+    (20, 18), (-20, 18), (20, -18), (-20, -18),
+    (0, 26), (0, -26), (28, 0), (-28, 0),
+    (30, 28), (-30, 28), (30, -28), (-30, -28),
+    (38, 36), (-38, 36), (38, -36), (-38, -36),
+    (46, 10), (-46, 10), (46, -10), (-46, -10),
 ]
 
 
@@ -104,8 +109,9 @@ def apply_jitter(rows):
             continue
         for k, r in enumerate(members):
             angle = 2 * math.pi * k / len(members) + 0.7
-            r["jx"] = x + 0.16 * math.cos(angle)
-            r["jy"] = y + 0.16 * math.sin(angle)
+            radius = 0.13 * (1 + 0.3 * k)  # spiral: room for big clusters
+            r["jx"] = x + radius * math.cos(angle)
+            r["jy"] = y + radius * math.sin(angle)
     for r in rows:
         r.setdefault("jx", r["x"])
         r.setdefault("jy", r["y"])
@@ -130,7 +136,7 @@ def place_labels(fig, ax, anns, point_xy, obstacles=()):
     for t in obstacles:
         point_boxes.append(t.get_window_extent(renderer))
 
-    for _ in range(6):
+    for _ in range(10):
         fig.canvas.draw()
         boxes = [a.get_window_extent(renderer) for a in anns]
         moved = 0
@@ -173,7 +179,7 @@ def build_chart(rows, out_path):
     n_new = len(rows) - n_old
     n_inferred = sum(1 for r in rows if r["confidence"] == "inferred")
 
-    fig, ax = plt.subplots(figsize=(18, 13), dpi=150)
+    fig, ax = plt.subplots(figsize=(22, 15), dpi=150)
     ax.set_xlim(-3.6, 3.6)
     ax.set_ylim(-3.6, 3.6)
     fig.subplots_adjust(top=0.885, bottom=0.115, left=0.105, right=0.96)
@@ -232,6 +238,20 @@ def build_chart(rows, out_path):
 
     place_labels(fig, ax, [a for a, _ in anns],
                  [(r["jx"], r["jy"]) for _, r in anns], obstacles=qtexts)
+
+    # Leader lines for labels pushed far from their dot
+    fig.canvas.draw()
+    renderer = fig.canvas.get_renderer()
+    for ann, r in anns:
+        dx, dy = ann.xyann
+        if math.hypot(dx, dy) < 20:
+            continue
+        bbox = ann.get_window_extent(renderer)
+        px, py = ax.transData.transform((r["jx"], r["jy"]))
+        bx = min(max(px, bbox.x0), bbox.x1)
+        by = min(max(py, bbox.y0), bbox.y1)
+        (xd, yd), (xl, yl) = ax.transData.inverted().transform([(px, py), (bx, by)])
+        ax.plot([xd, xl], [yd, yl], color="#999999", lw=0.6, alpha=0.7, zorder=4)
 
     # Titles
     fig.suptitle("Old World & New World Botanical Medicines by Traditional Energetics",

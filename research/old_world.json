@@ -1,0 +1,1028 @@
+[
+  {
+    "common_name": "Ginger",
+    "latin": "Zingiber officinale",
+    "origin": "old_world",
+    "temperature": "warming",
+    "temperature_degree": 3,
+    "temperature_note": "TCM nature: hot (gan jiang, dried ginger); Rosalee de la Foret: fresh warm, dried hot; Culpeper: hot in the second degree",
+    "moisture": "drying",
+    "moisture_degree": 2,
+    "moisture_note": "TCM: spicy and hot, can injure fluids (Sacred Lotus); Culpeper: hot and dry in the second degree",
+    "origin_note": "native to Maritime Southeast Asia (Wikipedia)",
+    "confidence": "documented",
+    "quotes": [
+      {
+        "claim": "temperature",
+        "text": "Fresh ginger is considered to be warm while dried ginger is considered to be hot.",
+        "url": "https://www.learningherbs.com/blog/ginger-uses",
+        "title": "Ginger Uses and Plant Profile"
+      },
+      {
+        "claim": "moisture",
+        "text": "Ginger is a warm to hot herb with a tendency towards dryness.",
+        "url": "https://www.learningherbs.com/blog/ginger-uses",
+        "title": "Ginger Uses and Plant Profile"
+      },
+      {
+        "claim": "origin",
+        "text": "Ginger originated in [Maritime Southeast Asia](https://en.wikipedia.org/wiki/Maritime_Southeast_Asia \"Maritime Southeast Asia\")",
+        "url": "https://en.wikipedia.org/wiki/Ginger",
+        "title": "Ginger - Wikipedia"
+      },
+      {
+        "claim": "temperature",
+        "text": "Gan Jiang is a spicy, hot herb traditionally used to warm the middle (Spleen and Stomach) and expel interior cold",
+        "url": "https://sacredlotus.com/go/chinese-herbs/substance/gan-jiang-dried-ginger-rhizome",
+        "title": "Chinese Herb: Gan Jiang (Dried Ginger Rhizome), dry Rhizoma Zingiberis | Sacred Lotus"
+      },
+      {
+        "claim": "moisture",
+        "text": "it is hot and dry in the\nsecond degree",
+        "url": "https://www.gutenberg.org/files/49513/49513-0.txt",
+        "title": "The Complete Herbal by Nicholas Culpeper - Project Gutenberg eBook #49513"
+      }
+    ]
+  },
+  {
+    "common_name": "Cinnamon",
+    "latin": "Cinnamomum verum",
+    "origin": "old_world",
+    "temperature": "warming",
+    "temperature_degree": 3,
+    "temperature_note": "TCM nature: hot (rou gui, cinnamon bark); CONFLICT: Culpeper calls cinnamon temperate yet drying - best-source reading: hot",
+    "moisture": "drying",
+    "moisture_degree": 2,
+    "moisture_note": "Culpeper: temperate yet drying; Sacred Lotus: Rou Gui is hot and drying, contraindicated in yin deficiency",
+    "origin_note": "native to Sri Lanka (Wikipedia; Ceylon cinnamon)",
+    "confidence": "inferred",
+    "quotes": [
+      {
+        "claim": "temperature",
+        "text": "Rou Gui is hot and drying, so it is contraindicated in yin deficiency with heat signs",
+        "url": "https://sacredlotus.com/go/chinese-herbs/substance/rou-gui-inner-bark-saigon-cinnamon",
+        "title": "Chinese Herb: Rou Gui (Inner Bark of Saigon Cinnamon), Cortex Cinnamomi Cassiae | Sacred Lotus"
+      },
+      {
+        "claim": "moisture",
+        "text": "Cinnamon, is\ntemperate yet drying, purges flegm chiefly from the head and joints",
+        "url": "https://www.gutenberg.org/files/49513/49513-0.txt",
+        "title": "The Complete Herbal by Nicholas Culpeper - Project Gutenberg eBook #49513"
+      },
+      {
+        "claim": "origin",
+        "text": "native to [Sri Lanka](https://en.wikipedia.org/wiki/Sri_Lanka \"Sri Lanka\")",
+        "url": "https://en.wikipedia.org/wiki/Cinnamomum_verum",
+        "title": "Cinnamomum verum - Wikipedia"
+      }
+    ]
+  },
+  {
+    "common_name": "Garlic",
+    "latin": "Allium sativum",
+    "origin": "old_world",
+    "temperature": "warming",
+    "temperature_degree": 3,
+    "temperature_note": "LearningHerbs: so hot, spicy, and pungent; Culpeper: hot in the fourth degree",
+    "moisture": "drying",
+    "moisture_degree": 2,
+    "moisture_note": "LearningHerbs energetics: warming, drying; Culpeper: hot and dry in the fourth degree",
+    "origin_note": "native to Central Asia and northeastern Iran (Wikipedia)",
+    "confidence": "documented",
+    "quotes": [
+      {
+        "claim": "temperature",
+        "text": "Because garlic is so hot, spicy, and pungent, it is best used for cold and stagnant conditions.",
+        "url": "https://www.learningherbs.com/blog/garlic-uses",
+        "title": "Garlic Uses and Plant Profile"
+      },
+      {
+        "claim": "moisture",
+        "text": "It is hot and dry in the fourth degree, breeds\ncorrupt blood",
+        "url": "https://www.gutenberg.org/files/49513/49513-0.txt",
+        "title": "The Complete Herbal by Nicholas Culpeper - Project Gutenberg eBook #49513"
+      },
+      {
+        "claim": "origin",
+        "text": "Garlic is native to [Central Asia](https://en.wikipedia.org/wiki/Central_Asia \"Central Asia\"), northeastern [Iran](https://en.wikipedia.org/wiki/Iran \"Iran\")",
+        "url": "https://en.wikipedia.org/wiki/Garlic",
+        "title": "Garlic - Wikipedia"
+      }
+    ]
+  },
+  {
+    "common_name": "Thyme",
+    "latin": "Thymus vulgaris",
+    "origin": "old_world",
+    "temperature": "warming",
+    "temperature_degree": 3,
+    "temperature_note": "LearningHerbs energetics: hot, dry; Culpeper: hot and dry in the third degree",
+    "moisture": "drying",
+    "moisture_degree": 2,
+    "moisture_note": "LearningHerbs: hot and drying energetics; Culpeper: dry in the third degree",
+    "origin_note": "native to southern Europe from the western Mediterranean to southern Italy (Wikipedia)",
+    "confidence": "documented",
+    "quotes": [
+      {
+        "claim": "temperature",
+        "text": "Thyme’s hot and drying energetics makes it a great match for cold and stagnant conditions",
+        "url": "https://www.learningherbs.com/blog/thyme-uses",
+        "title": "Thyme Uses and Plant Profile"
+      },
+      {
+        "claim": "moisture",
+        "text": "Thyme. Hot and dry in the third degree",
+        "url": "https://www.gutenberg.org/files/49513/49513-0.txt",
+        "title": "The Complete Herbal by Nicholas Culpeper - Project Gutenberg eBook #49513"
+      },
+      {
+        "claim": "origin",
+        "text": "The species is native to southern Europe from the western Mediterranean to southern Italy.",
+        "url": "https://en.wikipedia.org/wiki/Thymus_vulgaris",
+        "title": "Thymus vulgaris - Wikipedia"
+      }
+    ]
+  },
+  {
+    "common_name": "Rosemary",
+    "latin": "Salvia rosmarinus",
+    "origin": "old_world",
+    "temperature": "warming",
+    "temperature_degree": 2,
+    "temperature_note": "Culpeper: warming and comforting heat, helps all cold diseases; LearningHerbs: warming",
+    "moisture": "drying",
+    "moisture_degree": 2,
+    "moisture_note": "Culpeper: hot and dry in the second degree; LearningHerbs energetics: warming, drying",
+    "origin_note": "native to the Mediterranean region (Wikipedia)",
+    "confidence": "documented",
+    "quotes": [
+      {
+        "claim": "temperature",
+        "text": "by the warming and comforting heat\nthereof it helps all cold diseases, both of the head, stomach, liver,\nand belly",
+        "url": "https://www.gutenberg.org/files/49513/49513-0.txt",
+        "title": "The Complete Herbal by Nicholas Culpeper - Project Gutenberg eBook #49513"
+      },
+      {
+        "claim": "moisture",
+        "text": "Rosemary, hot and dry in the second degree",
+        "url": "https://www.gutenberg.org/files/49513/49513-0.txt",
+        "title": "The Complete Herbal by Nicholas Culpeper - Project Gutenberg eBook #49513"
+      },
+      {
+        "claim": "origin",
+        "text": "The species is [native](https://en.wikipedia.org/wiki/Native_plant \"Native plant\") to the [Mediterranean region](https://en.wikipedia.org/wiki/Mediterranean_Region \"Mediterranean Region\")",
+        "url": "https://en.wikipedia.org/wiki/Salvia_rosmarinus",
+        "title": "Rosemary - Wikipedia"
+      },
+      {
+        "claim": "temperature",
+        "text": "herbalists have long celebrated rosemary for its gently warming and dispersing effects, which bring benefits to the heart, digestion, liver, and mood",
+        "url": "https://www.learningherbs.com/blog/rosemary-uses",
+        "title": "Rosemary Uses and Plant Profile"
+      }
+    ]
+  },
+  {
+    "common_name": "Clove",
+    "latin": "Syzygium aromaticum",
+    "origin": "old_world",
+    "temperature": "warming",
+    "temperature_degree": 2,
+    "temperature_note": "TCM nature: warm (ding xiang); spicy (acrid), warm; Culpeper heat table lists cloves in the third degree",
+    "moisture": "drying",
+    "moisture_degree": 2,
+    "moisture_note": "TCM (Sacred Lotus): Ding Xiang is warm and drying; contraindicated in yin deficiency with heat",
+    "origin_note": "native to the Maluku Islands (Moluccas), Indonesia (Wikipedia)",
+    "confidence": "documented",
+    "quotes": [
+      {
+        "claim": "temperature",
+        "text": "It is spicy (acrid) and warm, entering the Kidney, Spleen, and Stomach channels.",
+        "url": "https://sacredlotus.com/go/chinese-herbs/substance/ding-xiang-clove-flower-bud",
+        "title": "Chinese Herb: Ding Xiang (Clove Flower Bud), Flos Caryophylli | Sacred Lotus"
+      },
+      {
+        "claim": "moisture",
+        "text": "Ding Xiang is warm and drying, so it is contraindicated in heat or febrile conditions and in Yin deficiency with heat",
+        "url": "https://sacredlotus.com/go/chinese-herbs/substance/ding-xiang-clove-flower-bud",
+        "title": "Chinese Herb: Ding Xiang (Clove Flower Bud), Flos Caryophylli | Sacred Lotus"
+      },
+      {
+        "claim": "origin",
+        "text": "They are native to the [Maluku Islands](https://en.wikipedia.org/wiki/Maluku_Islands \"Maluku Islands\"), or Moluccas, in Indonesia",
+        "url": "https://en.wikipedia.org/wiki/Syzygium_aromaticum",
+        "title": "Clove - Wikipedia"
+      }
+    ]
+  },
+  {
+    "common_name": "Black pepper",
+    "latin": "Piper nigrum",
+    "origin": "old_world",
+    "temperature": "warming",
+    "temperature_degree": 3,
+    "temperature_note": "TCM nature: hot (hu jiao); acrid and hot",
+    "moisture": "drying",
+    "moisture_degree": 2,
+    "moisture_note": "TCM (Sacred Lotus): acrid, hot, and drying; avoided in yin deficiency with heat signs",
+    "origin_note": "indigenous to the Malabar Coast, southwestern India (Wikipedia)",
+    "confidence": "documented",
+    "quotes": [
+      {
+        "claim": "temperature",
+        "text": "Acrid and hot, it enters the Stomach and Large Intestine channels.",
+        "url": "https://sacredlotus.com/go/chinese-herbs/substance/hu-jiao-black-pepper",
+        "title": "Chinese Herb: Hu Jiao (Black Pepper), Fructus Piperis Nigri | Sacred Lotus"
+      },
+      {
+        "claim": "moisture",
+        "text": "Hu Jiao is acrid, hot, and drying, so it is generally avoided in patterns of yin deficiency with heat signs",
+        "url": "https://sacredlotus.com/go/chinese-herbs/substance/hu-jiao-black-pepper",
+        "title": "Chinese Herb: Hu Jiao (Black Pepper), Fructus Piperis Nigri | Sacred Lotus"
+      },
+      {
+        "claim": "origin",
+        "text": "Black pepper is indigenous to the tropical evergreen forests of the [Malabar Coast](https://en.wikipedia.org/wiki/Malabar_Coast \"Malabar Coast\") in southwestern India",
+        "url": "https://en.wikipedia.org/wiki/Black_pepper",
+        "title": "Black pepper - Wikipedia"
+      }
+    ]
+  },
+  {
+    "common_name": "Tulsi",
+    "latin": "Ocimum tenuiflorum",
+    "origin": "old_world",
+    "temperature": "warming",
+    "temperature_degree": 2,
+    "temperature_note": "Ayurvedic virya: heating (Banyan); Evolutionary Herbalism: warming; CONFLICT: some herbalists report cooling (diaphoretic) - majority: warming",
+    "moisture": "drying",
+    "moisture_degree": 2,
+    "moisture_note": "Evolutionary Herbalism: pungent, warming, and drying (leaves; seeds demulcent); pungent rasa",
+    "origin_note": "native to tropical and subtropical Asia (Wikipedia; range extends to Australia/western Pacific)",
+    "confidence": "inferred",
+    "quotes": [
+      {
+        "claim": "temperature",
+        "text": "Rasa (taste): pungent\n- Virya (action): heating\n- Vipaka (post-digestive effect): pungent",
+        "url": "https://www.banyanbotanicals.com/products/tulsi-powder",
+        "title": "Tulsi Powder | Organic Holy Basil Powder - Ocimum Sanctum – Banyan Botanicals"
+      },
+      {
+        "claim": "moisture",
+        "text": "Holy Basil is pungent, warming, and drying.",
+        "url": "https://www.evolutionaryherbalism.com/2025/07/09/holy-basil/",
+        "title": "Holy Basil: The Sacred Herb of Ayurveda - The School of Evolutionary Herbalism"
+      },
+      {
+        "claim": "temperature_conflict",
+        "text": "warming and drying (1) warming and cooling (3)",
+        "url": "https://wintergreenbotanicals.com/2021/07/13/tulsi/",
+        "title": "Holy Basil (Tulsi) Monograph - Wintergreen Botanicals & Maria Noel Groves ~ Clinical Herbalist, Herbal Clinic & Education Center"
+      },
+      {
+        "claim": "origin",
+        "text": "It is native to tropical and subtropical regions of Asia, Australia and the western Pacific.",
+        "url": "https://en.wikipedia.org/wiki/Ocimum_tenuiflorum",
+        "title": "Ocimum tenuiflorum - Wikipedia"
+      }
+    ]
+  },
+  {
+    "common_name": "Angelica",
+    "latin": "Angelica archangelica",
+    "origin": "old_world",
+    "temperature": "warming",
+    "temperature_degree": 2,
+    "temperature_note": "mossherbalism (clinical materia medica): warming; Culpeper Key: hot and dry in the third degree",
+    "moisture": "drying",
+    "moisture_degree": 2,
+    "moisture_note": "mossherbalism: warming, drying, toning; Culpeper Key: hot and dry in the third degree",
+    "origin_note": "native range per PFAF (Europe/Asia)",
+    "confidence": "documented",
+    "quotes": [
+      {
+        "claim": "temperature",
+        "text": "Angelica warms cold digestion, sends circulation to cold hands and feet, brings up phlegm, and moves a scant, clotted, crampy period.",
+        "url": "https://mossherbalism.com/herbs/angelica/",
+        "title": "Angelica (Angelica archangelica): Uses and Cautions"
+      },
+      {
+        "claim": "moisture",
+        "text": "Is hot and dry in the third degree; opens, digests, makes\nthin, strengthens the heart, helps fluxes",
+        "url": "https://www.gutenberg.org/files/49513/49513-0.txt",
+        "title": "The Complete Herbal by Nicholas Culpeper - Project Gutenberg eBook #49513"
+      },
+      {
+        "claim": "origin",
+        "text": "**Range** | Europe. Naturalized in Britain\\[17\\].",
+        "url": "https://pfaf.org/User/Plant.aspx?LatinName=Angelica+archangelica",
+        "title": "Angelica archangelica Angelica, Norwegian angelica PFAF Plant Database"
+      }
+    ]
+  },
+  {
+    "common_name": "Chamomile",
+    "latin": "Matricaria chamomilla",
+    "origin": "old_world",
+    "temperature": "warming",
+    "temperature_degree": 1,
+    "temperature_note": "CONFLICT resolved to majority: slightly warming (LearningHerbs; CommonWealth monograph: warm, neutral) vs cooling readings (relaxing diaphoretic; some TCM-influenced sources)",
+    "moisture": "drying",
+    "moisture_degree": 2,
+    "moisture_note": "LearningHerbs: slightly warming, drying (aromatic bitter; not strongly astringent)",
+    "origin_note": "native to southern and eastern Europe (Wikipedia)",
+    "confidence": "inferred",
+    "quotes": [
+      {
+        "claim": "temperature",
+        "text": "Energetics:_** Warm, neutral and relaxant.",
+        "url": "https://commonwealthherbs.com/wp-content/uploads/2022/06/CCHH-HOTW-monograph-example-3.pdf",
+        "title": "Chamomile Monograph"
+      },
+      {
+        "claim": "moisture",
+        "text": "Energetics:** slightly warming, drying",
+        "url": "https://www.learningherbs.com/blog/chamomile-uses",
+        "title": "Chamomile Uses and Plant Profile"
+      },
+      {
+        "claim": "temperature_conflict",
+        "text": "Many herbalists consider it warming to the digestion, yet it is also used as a relaxing diaphoretic (cooling) in support of the fever process",
+        "url": "https://www.learningherbs.com/blog/chamomile-uses",
+        "title": "Chamomile Uses and Plant Profile"
+      },
+      {
+        "claim": "origin",
+        "text": "native to southern and eastern Europe. It can be found on all continents",
+        "url": "https://en.wikipedia.org/wiki/Matricaria_chamomilla",
+        "title": "Matricaria chamomilla - Wikipedia"
+      }
+    ]
+  },
+  {
+    "common_name": "Asian ginseng",
+    "latin": "Panax ginseng",
+    "origin": "old_world",
+    "temperature": "warming",
+    "temperature_degree": 1,
+    "temperature_note": "TCM nature: slightly warm (ren shen); sweet, slightly bitter, slightly warm",
+    "moisture": "moistening",
+    "moisture_degree": 2,
+    "moisture_note": "TCM: generates fluids and stops thirst - moistening/nourishing qi tonic",
+    "origin_note": "native to mountainous Russian Far East, Northeast China, Korean Peninsula (Wikipedia)",
+    "confidence": "documented",
+    "quotes": [
+      {
+        "claim": "temperature",
+        "text": "_Panax ginseng_) — sweet, slightly bitter, slightly warm; the strongest qi tonic of the three",
+        "url": "https://sacredlotus.com/go/chinese-herbs/substance/ren-shen-ginseng-root",
+        "title": "Chinese Herb: Ren Shen (Ginseng Root), Radix Ginseng | Sacred Lotus"
+      },
+      {
+        "claim": "moisture",
+        "text": "Generates fluids and stops thirst** — Wasting-and-Thirsting disorder (xião kē) and qi-and-fluid injury from profuse sweating or high fever.",
+        "url": "https://sacredlotus.com/go/chinese-herbs/substance/ren-shen-ginseng-root",
+        "title": "Chinese Herb: Ren Shen (Ginseng Root), Radix Ginseng | Sacred Lotus"
+      },
+      {
+        "claim": "origin",
+        "text": "Panax ginseng_ is native to mountainous regions of the [Russian Far East](https://en.wikipedia.org/wiki/Russian_Far_East \"Russian Far East\"), [Northeast China](https://en.wikipedia.org/wiki/Northeast_China \"Northeast China\"), and the [Korean Peninsula]",
+        "url": "https://en.wikipedia.org/wiki/Panax_ginseng",
+        "title": "Panax ginseng - Wikipedia"
+      }
+    ]
+  },
+  {
+    "common_name": "Astragalus",
+    "latin": "Astragalus membranaceus",
+    "origin": "old_world",
+    "temperature": "warming",
+    "temperature_degree": 1,
+    "temperature_note": "TCM nature: slightly warm (huang qi); CommonWealth Herbalism: mildly warming",
+    "moisture": "moistening",
+    "moisture_degree": 2,
+    "moisture_note": "mildly moistening, not a demulcent (CommonWealth; Evolutionary Herbalism: warming and moistening energetic quality)",
+    "origin_note": "E. Asia - China, Mongolia, Siberia (PFAF)",
+    "confidence": "documented",
+    "quotes": [
+      {
+        "claim": "temperature",
+        "text": "_Astragalus membranaceus_ is a Chinese herb which is mildly warming, moistening, and tonifying.",
+        "url": "https://commonwealthherbs.com/podcast-178-herbs-a-z-asparagus-astragalus/",
+        "title": "Herbs A-Z: Asparagus & Astragalus · Holistic Herbalism Podcast"
+      },
+      {
+        "claim": "moisture",
+        "text": "Keep in mind that it does have a warming, energetic quality and a moistening energetic quality.",
+        "url": "https://www.evolutionaryherbalism.com/2020/04/21/herbal-therapeutics-for-viral-respiratory-infections/",
+        "title": "Herbal Therapeutics for Viral Respiratory Infections - The School of Evolutionary Herbalism"
+      },
+      {
+        "claim": "origin",
+        "text": "**Range** | E. Asia - China, Mongolia and Siberia.",
+        "url": "https://pfaf.org/User/Plant.aspx?LatinName=Astragalus+membranaceus",
+        "title": "Astragalus membranaceus Huang Qi PFAF Plant Database"
+      },
+      {
+        "claim": "temperature",
+        "text": "Temperature Slightly Warm\n\nNature & Flavour Sweet, Slightly",
+        "url": "https://sacredlotus.com/go/chinese-herbs/substance/huang-qi-astragalus",
+        "title": "Chinese Herb: Huang Qi (Astragalus), Radix Astragali Membranacei | Sacred Lotus"
+      }
+    ]
+  },
+  {
+    "common_name": "Ashwagandha",
+    "latin": "Withania somnifera",
+    "origin": "old_world",
+    "temperature": "warming",
+    "temperature_degree": 2,
+    "temperature_note": "Ayurvedic virya: heating / ushna (Banyan; Charaka Samhita online)",
+    "moisture": "moistening",
+    "moisture_degree": 2,
+    "moisture_note": "Ayurvedic guna: snigdha (unctuous) - unctuous/oily, moistening rasayana",
+    "origin_note": "native to Middle East, North Africa, other African regions, southern Europe, Indian subcontinent (Wikipedia)",
+    "confidence": "documented",
+    "quotes": [
+      {
+        "claim": "temperature",
+        "text": "Rasa (taste): bitter, astringent, sweet\n- Virya (action): heating\n- Vipaka (post-digestive effect): sweet",
+        "url": "https://www.banyanbotanicals.com/products/ashwagandha-powder",
+        "title": "Ashwagandha Powder | Organic Withania Somnifera Root Powder – Banyan Botanicals"
+      },
+      {
+        "claim": "moisture",
+        "text": "Guna** (properties): Snigdha (unctuous), guru (heavy to digest)\n- **Virya** (potency): Ushna (hot)",
+        "url": "https://www.carakasamhitaonline.com/index.php?title=Ashwagandha",
+        "title": "Charak Samhita"
+      },
+      {
+        "claim": "origin",
+        "text": "family that is native to the [Middle East and North Africa](https://en.wikipedia.org/wiki/Middle_East_and_North_Africa \"Middle East and North Africa\"), other African regions,",
+        "url": "https://en.wikipedia.org/wiki/Withania_somnifera",
+        "title": "Withania somnifera - Wikipedia"
+      }
+    ]
+  },
+  {
+    "common_name": "Fenugreek",
+    "latin": "Trigonella foenum-graecum",
+    "origin": "old_world",
+    "temperature": "warming",
+    "temperature_degree": 2,
+    "temperature_note": "Ayurvedic: warming spice that kindles the digestive fire (Banyan label)",
+    "moisture": "moistening",
+    "moisture_degree": 2,
+    "moisture_note": "mucilaginous, almost oily (unctuous) quality (Herbal Reality); demulcent seeds",
+    "origin_note": "most likely originating in the Near East (Wikipedia)",
+    "confidence": "documented",
+    "quotes": [
+      {
+        "claim": "temperature",
+        "text": "Fenugreek, also known as methi, is a warming spice that kindles the digestive fire",
+        "url": "https://api.ods.od.nih.gov/dsld/s3/pdf/305634.pdf",
+        "title": "nih-banyan-fenugreek-pdf"
+      },
+      {
+        "claim": "moisture",
+        "text": "Throughout there is a mucilaginous almost oily (or ‘unctuous’) quality.",
+        "url": "https://www.herbalreality.com/herb/fenugreek/",
+        "title": "Fenugreek (Trigonella foenum-graecum): Benefits, Safety, Uses | Herbal Reality"
+      },
+      {
+        "claim": "origin",
+        "text": "Most likely originating in the [Near East](https://en.wikipedia.org/wiki/Near_East \"Near East\"), fenugreek is cultivated worldwide as a [semiarid](https://en.wikipedia.org/wiki/Semi-arid_climate \"Semi-arid climate\") crop",
+        "url": "https://en.wikipedia.org/wiki/Fenugreek",
+        "title": "Fenugreek - Wikipedia"
+      }
+    ]
+  },
+  {
+    "common_name": "Dong quai",
+    "latin": "Angelica sinensis",
+    "origin": "old_world",
+    "temperature": "warming",
+    "temperature_degree": 2,
+    "temperature_note": "TCM nature: warm (dang gui); sweet, spicy, bitter, warm",
+    "moisture": "moistening",
+    "moisture_degree": 2,
+    "moisture_note": "TCM: moistens the intestines and moves the bowels; premier Blood tonic (nourishes blood)",
+    "origin_note": "indigenous to China (Wikipedia)",
+    "confidence": "documented",
+    "quotes": [
+      {
+        "claim": "temperature",
+        "text": "Temperature Warm\n\nNature & Flavour Sweet, Spicy, Bitter, Warm",
+        "url": "https://sacredlotus.com/go/chinese-herbs/substance/dang-gui-chinese-angelica-root",
+        "title": "Chinese Herb: Dang Gui (Chinese Angelica Root), Radix Angelicae Sinensis | Sacred Lotus"
+      },
+      {
+        "claim": "moisture",
+        "text": "Dang Gui (Chinese Angelica Root) is a premier Blood tonic that also moves Blood, alleviates pain, and moistens the intestines",
+        "url": "https://sacredlotus.com/go/chinese-herbs/substance/dang-gui-chinese-angelica-root",
+        "title": "Chinese Herb: Dang Gui (Chinese Angelica Root), Radix Angelicae Sinensis | Sacred Lotus"
+      },
+      {
+        "claim": "origin",
+        "text": "a herb belonging to the family [Apiaceae](https://en.wikipedia.org/wiki/Apiaceae \"Apiaceae\"), indigenous to [China](https://en.wikipedia.org/wiki/China \"China\")",
+        "url": "https://en.wikipedia.org/wiki/Angelica_sinensis",
+        "title": "Angelica sinensis - Wikipedia"
+      }
+    ]
+  },
+  {
+    "common_name": "Marshmallow",
+    "latin": "Althaea officinalis",
+    "origin": "old_world",
+    "temperature": "cooling",
+    "temperature_degree": 2,
+    "temperature_note": "Rosalee de la Foret: cooling, moistening demulcent; Culpeper Key (roots) diverges: meanly hot, of a digesting, softening nature",
+    "moisture": "moistening",
+    "moisture_degree": 2,
+    "moisture_note": "demulcent; mucilaginous polysaccharides; soothing, cooling, moistening action",
+    "origin_note": "indigenous to Europe, Western Asia and North Africa (Wikipedia)",
+    "confidence": "documented",
+    "quotes": [
+      {
+        "claim": "temperature",
+        "text": "Marshmallow root tea is cooling and moistening, a welcome balm to dry tissues.",
+        "url": "https://www.herbalremediesadvice.org/marshmallow-herb.html",
+        "title": "The Marshmallow Herb"
+      },
+      {
+        "claim": "moisture",
+        "text": "This soothing, cooling, and moistening action is called demulcent.",
+        "url": "https://www.herbalremediesadvice.org/marshmallow-herb.html",
+        "title": "The Marshmallow Herb"
+      },
+      {
+        "claim": "temperature_conflict",
+        "text": "Of Marsh mallows, are meanly hot, of a digesting, softening\nnature",
+        "url": "https://www.gutenberg.org/files/49513/49513-0.txt",
+        "title": "The Complete Herbal by Nicholas Culpeper - Project Gutenberg eBook #49513"
+      },
+      {
+        "claim": "origin",
+        "text": "is a species of flowering plant indigenous to Europe, Western Asia and North Africa,",
+        "url": "https://en.wikipedia.org/wiki/Althaea_officinalis",
+        "title": "Althaea officinalis - Wikipedia"
+      }
+    ]
+  },
+  {
+    "common_name": "Licorice",
+    "latin": "Glycyrrhiza glabra",
+    "origin": "old_world",
+    "temperature": "cooling",
+    "temperature_degree": 2,
+    "temperature_note": "Ayurvedic virya: cooling (Banyan); CONFLICT: TCM holds gan cao as neutral (Sacred Lotus) - majority/best modern reading: cooling",
+    "moisture": "moistening",
+    "moisture_degree": 2,
+    "moisture_note": "demulcent; sweet, nourishing, slippery demulcent texture (Banyan)",
+    "origin_note": "native to West Asia, Tropical Asia, North Africa, southern Europe (Wikipedia)",
+    "confidence": "inferred",
+    "quotes": [
+      {
+        "claim": "temperature",
+        "text": "Rasa (taste): sweet, bitter\n- Virya (action): cooling\n- Vipaka (post-digestive effect): sweet",
+        "url": "https://www.banyanbotanicals.com/products/licorice-powder",
+        "title": "Licorice Root Powder | Organic Licorice Powder – Banyan Botanicals"
+      },
+      {
+        "claim": "moisture",
+        "text": "Its demulcent quality assists the natural lubrication of the mucosal membranes",
+        "url": "https://www.banyanbotanicals.com/products/licorice-powder",
+        "title": "Licorice Root Powder | Organic Licorice Powder – Banyan Botanicals"
+      },
+      {
+        "claim": "temperature_conflict",
+        "text": "Temperature Neutral\n\nNature & Flavour Sweet, Neutral",
+        "url": "https://sacredlotus.com/go/chinese-herbs/substance/gan-cao-licorice-root",
+        "title": "Chinese Herb: Gan Cao (Licorice Root), Radix Glycyrrhizae | Sacred Lotus"
+      },
+      {
+        "claim": "origin",
+        "text": "native to [West Asia](https://en.wikipedia.org/wiki/West_Asia \"West Asia\"), [Tropical Asia](https://en.wikipedia.org/wiki/Tropical_Asia \"Tropical Asia\"), [North Africa](https://en.wikipedia.org/wiki/North_Africa",
+        "url": "https://en.wikipedia.org/wiki/Glycyrrhiza_glabra",
+        "title": "Liquorice - Wikipedia"
+      }
+    ]
+  },
+  {
+    "common_name": "Comfrey",
+    "latin": "Symphytum officinale",
+    "origin": "old_world",
+    "temperature": "cooling",
+    "temperature_degree": 2,
+    "temperature_note": "cooling demulcent (Eco Gardens by Rebecca); Energetics: cooling, moistening",
+    "moisture": "moistening",
+    "moisture_degree": 2,
+    "moisture_note": "demulcent; also a tonic astringent (secondary drying)",
+    "origin_note": "native to Europe (Wikipedia)",
+    "confidence": "documented",
+    "quotes": [
+      {
+        "claim": "temperature",
+        "text": "It is a cooling demulcent and a tonic astringent.",
+        "url": "https://www.rebeccasgardensboulder.com/comfrey",
+        "title": "Comfrey — Eco Gardens By Rebecca"
+      },
+      {
+        "claim": "moisture",
+        "text": "Cooling, moistening, secondary drying, demulcent",
+        "url": "https://www.rebeccasgardensboulder.com/comfrey",
+        "title": "Comfrey — Eco Gardens By Rebecca"
+      },
+      {
+        "claim": "origin",
+        "text": "It is native to Europe, growing in damp, grassy places.",
+        "url": "https://en.wikipedia.org/wiki/Symphytum_officinale",
+        "title": "Symphytum officinale - Wikipedia"
+      }
+    ]
+  },
+  {
+    "common_name": "Shatavari",
+    "latin": "Asparagus racemosus",
+    "origin": "old_world",
+    "temperature": "cooling",
+    "temperature_degree": 2,
+    "temperature_note": "virya: cooling (Banyan); CommonWealth Herbalism: cooling, moistening, relaxant",
+    "moisture": "moistening",
+    "moisture_degree": 2,
+    "moisture_note": "moistening quality soothes and nurtures membranes (Banyan); demulcent rasayana",
+    "origin_note": "native from Africa through southern Asia, including the Indian subcontinent, to northern Australia (Wikipedia)",
+    "confidence": "documented",
+    "quotes": [
+      {
+        "claim": "temperature",
+        "text": "_Asparagus racemosus_, called shatavari, is an Ayurvedic herb with cooling, moistening, and relaxant qualities.",
+        "url": "https://commonwealthherbs.com/podcast-178-herbs-a-z-asparagus-astragalus/",
+        "title": "Herbs A-Z: Asparagus & Astragalus · Holistic Herbalism Podcast"
+      },
+      {
+        "claim": "moisture",
+        "text": "Its moistening quality soothes and nurtures membranes of the lungs, stomach, kidneys, and reproductive organs",
+        "url": "https://www.banyanbotanicals.com/products/shatavari-powder",
+        "title": "Shatavari Powder | Organic Asparagus Racemosus – Banyan Botanicals"
+      },
+      {
+        "claim": "origin",
+        "text": "native from [Africa](https://en.wikipedia.org/wiki/Africa \"Africa\") through southern Asia, including the [Indian subcontinent](https://en.wikipedia.org/wiki/Indian_subcontinent \"Indian subcontinent\"),",
+        "url": "https://en.wikipedia.org/wiki/Asparagus_racemosus",
+        "title": "Asparagus racemosus - Wikipedia"
+      },
+      {
+        "claim": "temperature",
+        "text": "Rasa (taste): sweet, bitter\n- Virya (action): cooling\n- Vipaka (post-digestive effect): sweet",
+        "url": "https://www.banyanbotanicals.com/products/shatavari-powder",
+        "title": "Shatavari Powder | Organic Asparagus Racemosus – Banyan Botanicals"
+      }
+    ]
+  },
+  {
+    "common_name": "Violet",
+    "latin": "Viola odorata",
+    "origin": "old_world",
+    "temperature": "cooling",
+    "temperature_degree": 2,
+    "temperature_note": "Culpeper: all the Violets are cold and moist; Jim McDonald (Herbal Remedies Advice): cooling, moistening",
+    "moisture": "moistening",
+    "moisture_degree": 2,
+    "moisture_note": "primarily demulcent (Jim McDonald); cold and moist per Culpeper",
+    "origin_note": "native to Eurasia (Wikipedia)",
+    "confidence": "documented",
+    "quotes": [
+      {
+        "claim": "temperature",
+        "text": "All the Violets are cold and moist\nwhile they are fresh and green",
+        "url": "https://www.gutenberg.org/files/49513/49513-0.txt",
+        "title": "The Complete Herbal by Nicholas Culpeper - Project Gutenberg eBook #49513"
+      },
+      {
+        "claim": "moisture",
+        "text": "Foundational actions**: primarily demulcent; astringent, bitter as indicated by taste",
+        "url": "https://www.herbalremediesadvice.org/violet-herb.html",
+        "title": "Violet Herb"
+      },
+      {
+        "claim": "origin",
+        "text": "The plant is native to Eurasia.",
+        "url": "https://en.wikipedia.org/wiki/Viola_odorata",
+        "title": "Viola odorata - Wikipedia"
+      }
+    ]
+  },
+  {
+    "common_name": "Dandelion",
+    "latin": "Taraxacum officinale",
+    "origin": "old_world",
+    "temperature": "cooling",
+    "temperature_degree": 2,
+    "temperature_note": "LearningHerbs: cooling and draining, specific to hot and damp conditions; bitter",
+    "moisture": "drying",
+    "moisture_degree": 2,
+    "moisture_note": "LearningHerbs energetics: cooling, drying (leaf bitter/salty, root bitter/sweet)",
+    "origin_note": "originally native to Eurasia (Wikipedia)",
+    "confidence": "documented",
+    "quotes": [
+      {
+        "claim": "temperature",
+        "text": "It is both cooling and draining, which makes it specific to the hot and damp conditions that the liver is easily prone to.",
+        "url": "https://www.learningherbs.com/blog/dandelion-uses",
+        "title": "Dandelion Uses and Plant Profile"
+      },
+      {
+        "claim": "moisture",
+        "text": "Energetics:** cooling, drying\n- **Taste:** leaf: bitter, salty; root: bitter, sweet",
+        "url": "https://www.learningherbs.com/blog/dandelion-uses",
+        "title": "Dandelion Uses and Plant Profile"
+      },
+      {
+        "claim": "origin",
+        "text": "Originally native to [Eurasia](https://en.wikipedia.org/wiki/Eurasia \"Eurasia\"), as a result of its",
+        "url": "https://en.wikipedia.org/wiki/Taraxacum_officinale",
+        "title": "Taraxacum officinale - Wikipedia"
+      }
+    ]
+  },
+  {
+    "common_name": "Burdock",
+    "latin": "Arctium lappa",
+    "origin": "old_world",
+    "temperature": "cooling",
+    "temperature_degree": 2,
+    "temperature_note": "most herbalists agree burdock tends to be cooling (LearningHerbs); CONFLICT: Culpeper Key says temperately hot and dry",
+    "moisture": "drying",
+    "moisture_degree": 1,
+    "moisture_note": "moisture amphoteric: balancing dry and damp (LearningHerbs); mild diuretic, hence mildly drying",
+    "origin_note": "Eurasian species; native to the temperate Old World, Scandinavia to the Mediterranean (Wikipedia)",
+    "confidence": "inferred",
+    "quotes": [
+      {
+        "claim": "temperature",
+        "text": "While most herbalists agree that burdock tends to be cooling, there is a complexity in its effect on internal moisture",
+        "url": "https://www.learningherbs.com/blog/burdock-uses",
+        "title": "Burdock Uses and Plant Profile"
+      },
+      {
+        "claim": "moisture",
+        "text": "the root is a mild diuretic and the seed more so. Any time an herb promotes fluid loss, we designate it as drying",
+        "url": "https://www.learningherbs.com/blog/burdock-uses",
+        "title": "Burdock Uses and Plant Profile"
+      },
+      {
+        "claim": "temperature_conflict",
+        "text": "Burdock, temperately hot and dry.",
+        "url": "https://www.gutenberg.org/files/49513/49513-0.txt",
+        "title": "The Complete Herbal by Nicholas Culpeper - Project Gutenberg eBook #49513"
+      },
+      {
+        "claim": "origin",
+        "text": "is a Eurasian species of plants in the family [Asteraceae](https://en.wikipedia.org/wiki/Asteraceae \"Asteraceae\").",
+        "url": "https://en.wikipedia.org/wiki/Arctium_lappa",
+        "title": "Arctium lappa - Wikipedia"
+      }
+    ]
+  },
+  {
+    "common_name": "Peppermint",
+    "latin": "Mentha ×piperita",
+    "origin": "old_world",
+    "temperature": "cooling",
+    "temperature_degree": 2,
+    "temperature_note": "distinctly cooling action from high menthol content (LearningHerbs); energetics listed as variable: warming to cooling",
+    "moisture": "drying",
+    "moisture_degree": 2,
+    "moisture_note": "LearningHerbs energetics: variable: warming to cooling, drying",
+    "origin_note": "indigenous to Europe and the Middle East (Wikipedia)",
+    "confidence": "documented",
+    "quotes": [
+      {
+        "claim": "temperature",
+        "text": "This distinctly cooling action is due to the plant’s high menthol content.",
+        "url": "https://www.learningherbs.com/blog/peppermint-uses",
+        "title": "Peppermint Uses and Plant Profile"
+      },
+      {
+        "claim": "moisture",
+        "text": "Energetics:** variable: warming to cooling, drying",
+        "url": "https://www.learningherbs.com/blog/peppermint-uses",
+        "title": "Peppermint Uses and Plant Profile"
+      },
+      {
+        "claim": "origin",
+        "text": "Indigenous to Europe and the Middle East,[\\[2\\]](https://en.wikipedia.org/wiki/Peppermint#cite_note-2)",
+        "url": "https://en.wikipedia.org/wiki/Peppermint",
+        "title": "Peppermint - Wikipedia"
+      }
+    ]
+  },
+  {
+    "common_name": "Yarrow",
+    "latin": "Achillea millefolium",
+    "origin": "old_world",
+    "temperature": "cooling",
+    "temperature_degree": 1,
+    "temperature_note": "CONFLICT: Matthew Wood - both cooling and warming; LearningHerbs: harmonizing, tendency towards cooling; Culpeper table: cold in the first degree. Majority: mildly cooling",
+    "moisture": "drying",
+    "moisture_degree": 2,
+    "moisture_note": "astringent (urinary astringent, styptic); LearningHerbs: drying tendency",
+    "origin_note": "native to temperate Eurasia and North America - circumboreal (Wikipedia)",
+    "confidence": "inferred",
+    "quotes": [
+      {
+        "claim": "temperature",
+        "text": "Energetics:** harmonizing, with a tendency towards cooling, drying",
+        "url": "https://www.learningherbs.com/blog/yarrow-uses",
+        "title": "Yarrow Uses and Plant Profile"
+      },
+      {
+        "claim": "moisture",
+        "text": "It’s a urinary astringent and antiseptic, helping to dispel the infection while toning the tissues.",
+        "url": "https://www.learningherbs.com/blog/yarrow-uses",
+        "title": "Yarrow Uses and Plant Profile"
+      },
+      {
+        "claim": "temperature_conflict",
+        "text": "\\[Yarrow\\] is both cooling and warming, fluid generating and controlling",
+        "url": "https://www.learningherbs.com/blog/yarrow-uses",
+        "title": "Yarrow Uses and Plant Profile"
+      },
+      {
+        "claim": "origin",
+        "text": "The plant is [native](https://en.wikipedia.org/wiki/Native_species \"Native species\") to [temperate regions](https://en.wikipedia.org/wiki/Temperate_regions \"Temperate regions\") of Eurasia and North America",
+        "url": "https://en.wikipedia.org/wiki/Achillea_millefolium",
+        "title": "Achillea millefolium - Wikipedia"
+      },
+      {
+        "claim": "temperature",
+        "text": "Herbs cold in the first degree._ Sorrel, Wood-sorrel, Arach, Burdock,\nShepherd’s-purse, Pellitory of the wall, Hawk-weed, Mallows, Yarrow",
+        "url": "https://www.gutenberg.org/files/49513/49513-0.txt",
+        "title": "The Complete Herbal by Nicholas Culpeper - Project Gutenberg eBook #49513"
+      }
+    ]
+  },
+  {
+    "common_name": "Nettle",
+    "latin": "Urtica dioica",
+    "origin": "old_world",
+    "temperature": "cooling",
+    "temperature_degree": 2,
+    "temperature_note": "LearningHerbs energetics: cooling, drying; CONFLICT: Culpeper (herb of Mars) implies hot and dry - modern consensus: cooling",
+    "moisture": "drying",
+    "moisture_degree": 2,
+    "moisture_note": "astringent; can be overly drying for some constitutions (Rosalee de la Foret)",
+    "origin_note": "originally native to Europe, temperate Asia, western North Africa (Wikipedia)",
+    "confidence": "inferred",
+    "quotes": [
+      {
+        "claim": "temperature",
+        "text": "Energetics:** cooling, drying\n- **Taste:** salty",
+        "url": "https://www.learningherbs.com/blog/stinging-nettle-uses",
+        "title": "Stinging Nettle Uses and Plant Profile"
+      },
+      {
+        "claim": "moisture",
+        "text": "Others find that nettle can be overly drying for them and report getting headaches after drinking a strong nettle tea.",
+        "url": "https://www.herbalremediesadvice.org/nettle-herb.html",
+        "title": "Nettle Herb"
+      },
+      {
+        "claim": "temperature_conflict",
+        "text": "This is also an herb Mars claims dominion\nover. You know Mars is hot and dry",
+        "url": "https://www.gutenberg.org/files/49513/49513-0.txt",
+        "title": "The Complete Herbal by Nicholas Culpeper - Project Gutenberg eBook #49513"
+      },
+      {
+        "claim": "origin",
+        "text": "Originally native to Europe, much of temperate Asia and western North Africa,[\\[2\\]](https://en.wikipedia.org/wiki/Urtica_dioica#cite_note-POWO-2)",
+        "url": "https://en.wikipedia.org/wiki/Urtica_dioica",
+        "title": "Urtica dioica - Wikipedia"
+      }
+    ]
+  },
+  {
+    "common_name": "Elder",
+    "latin": "Sambucus nigra",
+    "origin": "old_world",
+    "temperature": "cooling",
+    "temperature_degree": 2,
+    "temperature_note": "Jim McDonald: elderflowers open the pores to cool the body (relaxant diaphoretic); LearningHerbs: cooling, drying",
+    "moisture": "drying",
+    "moisture_degree": 2,
+    "moisture_note": "LearningHerbs energetics: cooling, drying (flowers bitter; berries sour)",
+    "origin_note": "native to the Azores, Europe, and the Middle East (Wikipedia)",
+    "confidence": "documented",
+    "quotes": [
+      {
+        "claim": "temperature",
+        "text": "As a gentle but virtuous relaxant diaphoretic, they open the pores to cool the body",
+        "url": "https://www.herbcraft.org/plants/elder",
+        "title": "elder | herbcraft.org"
+      },
+      {
+        "claim": "moisture",
+        "text": "Energetics:** cooling, drying\n- **Taste:** berries: sour; flowers: bitter, sweet",
+        "url": "https://www.learningherbs.com/blog/elder-uses",
+        "title": "Elder Uses and Plant Profile"
+      },
+      {
+        "claim": "origin",
+        "text": "_Sambucus nigra_ is native to the Azores, Europe, and the Middle East[\\[2\\]](https://en.wikipedia.org/wiki/Sambucus_nigra#cite_note-POWO-2)",
+        "url": "https://en.wikipedia.org/wiki/Sambucus_nigra",
+        "title": "Sambucus nigra - Wikipedia"
+      }
+    ]
+  },
+  {
+    "common_name": "Milk thistle",
+    "latin": "Silybum marianum",
+    "origin": "old_world",
+    "temperature": "cooling",
+    "temperature_degree": 1,
+    "temperature_note": "GENUINELY CONTESTED: Herbal Academy: cooling; LearningHerbs (Rosalee): neutral in taste/moisture/thermal indexes; Herbal Reality: sweet, warming, nourishing. Majority: cooling",
+    "moisture": "drying",
+    "moisture_degree": 1,
+    "moisture_note": "clinic materia medica: cool and dry; Rosalee: neutral moisture - mildly drying reading adopted",
+    "origin_note": "once native from Southern Europe through Asia; Mediterranean region (Wikipedia)",
+    "confidence": "inferred",
+    "quotes": [
+      {
+        "claim": "temperature",
+        "text": "Energetics​:** Cooling",
+        "url": "https://theherbalacademy.com/blog/milk-thistle/",
+        "title": "Milk Thistle: A Spring Herb Your Liver Will Love"
+      },
+      {
+        "claim": "moisture",
+        "text": "Moisture: drying",
+        "url": "https://herbs.artemis-temple.com/monographs/silybum-marianum/",
+        "title": "Silybum marianum – Artemis Herbal Remedies Database"
+      },
+      {
+        "claim": "temperature_conflict",
+        "text": "milk thistle is a neutral herb in taste, moisture, and thermal indexes",
+        "url": "https://www.learningherbs.com/blog/milk-thistle-uses",
+        "title": "Milk Thistle Uses and Plant Profile"
+      },
+      {
+        "claim": "temperature_conflict",
+        "text": "Milk thistle has a sweet, warming and nourishing action.",
+        "url": "https://www.herbalreality.com/herb/milk-thistle/",
+        "title": "Milk Thistle (Silybum marianum): Benefits, Safety, Uses | Herbal Reality"
+      },
+      {
+        "claim": "origin",
+        "text": "Once native from Southern Europe through Asia, it has spread throughout the world.",
+        "url": "https://en.wikipedia.org/wiki/Silybum_marianum",
+        "title": "Silybum marianum - Wikipedia"
+      }
+    ]
+  },
+  {
+    "common_name": "Lemon balm",
+    "latin": "Melissa officinalis",
+    "origin": "old_world",
+    "temperature": "cooling",
+    "temperature_degree": 2,
+    "temperature_note": "in western herbalism, lemon balm is often considered cooling (Rosalee); CONFLICT: some warming readings (Ayurveda sour taste; Culpeper Key: Balm hot and dry)",
+    "moisture": "drying",
+    "moisture_degree": 1,
+    "moisture_note": "For Rosalee, lemon balm is cooling and slightly drying",
+    "origin_note": "native to south-central Europe, the Mediterranean, Central Asia, and Iran (Wikipedia)",
+    "confidence": "inferred",
+    "quotes": [
+      {
+        "claim": "temperature",
+        "text": "in western herbalism, lemon balm is often considered cooling",
+        "url": "https://www.learningherbs.com/blog/lemon-balm-uses",
+        "title": "Lemon Balm Uses and Plant Profile"
+      },
+      {
+        "claim": "moisture",
+        "text": "For me, lemon balm is cooling and slightly drying.",
+        "url": "https://www.learningherbs.com/blog/lemon-balm-uses",
+        "title": "Lemon Balm Uses and Plant Profile"
+      },
+      {
+        "claim": "temperature_conflict",
+        "text": "Some see the aromatic qualities of lemon balm as being warming and in Ayurveda the sour taste is generally seen as warming",
+        "url": "https://www.learningherbs.com/blog/lemon-balm-uses",
+        "title": "Lemon Balm Uses and Plant Profile"
+      },
+      {
+        "claim": "temperature_conflict",
+        "text": "Balm. Hot and dry: outwardly mixed with salt",
+        "url": "https://www.gutenberg.org/files/49513/49513-0.txt",
+        "title": "The Complete Herbal by Nicholas Culpeper - Project Gutenberg eBook #49513"
+      },
+      {
+        "claim": "origin",
+        "text": "to south-central Europe, the [Mediterranean](https://en.wikipedia.org/wiki/Mediterranean \"Mediterranean\"), Central Asia, and",
+        "url": "https://en.wikipedia.org/wiki/Melissa_officinalis",
+        "title": "Lemon balm - Wikipedia"
+      }
+    ]
+  }
+]

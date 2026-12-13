@@ -14,19 +14,18 @@ moistening (left) → drying (right).
 
 ## 2. Current Status
 ### Done
-- [x] Project scaffolded; skills loaded (project-state-management, clinical-reference-databases, grounded-citations, remedy_personality_picker)
-- [x] Environment verified: /usr/bin/python3.10, matplotlib 3.5.1, git 2.34.1
+- [x] Research: 53 records (28 old world / 25 new world), 192 source extracts, 180+ verbatim quotes
+- [x] Mechanical verification: 0 problems (quote substrings, structure, URL policy, dupes)
+- [x] data/botanicals.csv compiled (53 rows)
+- [x] Chart rendered + vision QC passed (53 labels legible, leader lines, round 2)
+- [x] README.md (Phosphorus voice)
 
 ### In Progress
-- [ ] Old world research (subagent sa-0-1985afc0) → research/old_world.json
-- [ ] New world research (subagent sa-1-5f603c9a) → research/new_world.json
+- [ ] (none)
 
 ### Not Started
-- [ ] Verify subagent records (structure + quote substring checks against saved extracts)
-- [ ] Compile master dataset data/botanicals.csv
-- [ ] Chart script src/plot_chart.py → output/botanical_energetics_chart.png
-- [ ] README.md (Phosphorus personality)
-- [ ] git commit (Walker pushes to origin main)
+- [ ] Walker review + push to origin main
+- [ ] (optional) interactive HTML version of the chart
 
 ## 3. Architecture & Key Decisions
 | Decision | Rationale | Date |
@@ -42,7 +41,7 @@ moistening (left) → drying (right).
 - **Risk:** Warm-moist quadrant may be thin (esp. new world) → report honestly, don't force.
 
 ## 5. Next Step (only ONE)
-> **Next:** Compile data/botanicals.csv once both research subagents return and records verify.
+> **Next:** Walker reviews the chart; push to origin main (GitHub repo not yet created).
 
 ## 6. Environment & Tooling Notes
 - Runtime: /usr/bin/python3.10; matplotlib 3.5.1; git 2.34.1
@@ -53,6 +52,7 @@ moistening (left) → drying (right).
 ## 7. Recent Session Log
 - 2026-12-13: Project created; scaffolded; research dispatched to 2 parallel subagents.
 - 2026-12-13: Chart script verified (synthetic CSV + vision QC; 4 layout bugs fixed); subagents mid-research, 168 source extracts saved.
+- 2026-12-13: Research returned (53 records, 0 verification problems); CSV compiled; chart QC-passed round 2 (leader lines); README written.
 
 ## 8. References
 - Skill: research/grounded-citations (quote-provenance rules for subagent records)
