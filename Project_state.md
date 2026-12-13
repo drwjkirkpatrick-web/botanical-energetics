@@ -52,6 +52,7 @@ moistening (left) → drying (right).
 
 ## 7. Recent Session Log
 - 2026-12-13: Project created; scaffolded; research dispatched to 2 parallel subagents.
+- 2026-12-13: Chart script verified (synthetic CSV + vision QC; 4 layout bugs fixed); subagents mid-research, 168 source extracts saved.
 
 ## 8. References
 - Skill: research/grounded-citations (quote-provenance rules for subagent records)
