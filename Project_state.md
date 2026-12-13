@@ -19,12 +19,12 @@ moistening (left) → drying (right).
 - [x] data/botanicals.csv compiled (53 rows)
 - [x] Chart rendered + vision QC passed (53 labels legible, leader lines, round 2)
 - [x] README.md (Phosphorus voice)
+- [x] GitHub repo created + pushed: drwjkirkpatrick-web/botanical-energetics (public, main)
 
 ### In Progress
 - [ ] (none)
 
 ### Not Started
-- [ ] Walker review + push to origin main
 - [ ] (optional) interactive HTML version of the chart
 
 ## 3. Architecture & Key Decisions
@@ -53,6 +53,7 @@ moistening (left) → drying (right).
 - 2026-12-13: Project created; scaffolded; research dispatched to 2 parallel subagents.
 - 2026-12-13: Chart script verified (synthetic CSV + vision QC; 4 layout bugs fixed); subagents mid-research, 168 source extracts saved.
 - 2026-12-13: Research returned (53 records, 0 verification problems); CSV compiled; chart QC-passed round 2 (leader lines); README written.
+- 2026-12-13: gh token re-authorized via device flow; repo created and pushed to drwjkirkpatrick-web/botanical-energetics (public, main @ f56e1e7).
 
 ## 8. References
 - Skill: research/grounded-citations (quote-provenance rules for subagent records)
