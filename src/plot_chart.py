@@ -52,15 +52,19 @@ QUADRANTS = [
 ]
 
 OFFSET_CANDIDATES = [
-    (9, 8), (-9, 8), (9, -8), (-9, -8),
-    (0, 11), (0, -11), (13, 0), (-13, 0),
-    (15, 14), (-15, 14), (15, -14), (-15, -14),
-    (20, 18), (-20, 18), (20, -18), (-20, -18),
-    (0, 26), (0, -26), (28, 0), (-28, 0),
-    (30, 28), (-30, 28), (30, -28), (-30, -28),
-    (38, 36), (-38, 36), (38, -36), (-38, -36),
-    (46, 10), (-46, 10), (46, -10), (-46, -10),
+    (6, 5), (-6, 5), (6, -5), (-6, -5),
+    (0, 7), (0, -7), (9, 0), (-9, 0),
+    (11, 9), (-11, 9), (11, -9), (-11, -9),
+    (15, 12), (-15, 12), (15, -12), (-15, -12),
+    (0, 17), (0, -17), (19, 0), (-19, 0),
+    (21, 18), (-21, 18), (21, -18), (-21, -18),
+    (27, 24), (-27, 24), (27, -24), (-27, -24),
+    (33, 30), (-33, 30), (33, -30), (-33, -30),
+    (40, 7), (-40, 7), (40, -7), (-40, -7),
+    (48, 12), (-48, 12), (48, -12), (-48, -12),
 ]
+
+LEADER_DISTANCE_THRESHOLD = 22
 
 
 def load_rows(path):
@@ -132,38 +136,42 @@ def place_labels(fig, ax, anns, point_xy, obstacles=()):
     point_boxes = []
     for (x, y) in point_xy:
         px, py = ax.transData.transform((x, y))
-        point_boxes.append(Bbox([[px - 9, py - 9], [px + 9, py + 9]]))
+        point_boxes.append(Bbox([[px - 11, py - 11], [px + 11, py + 11]]))
     for t in obstacles:
         point_boxes.append(t.get_window_extent(renderer))
 
-    for _ in range(10):
+    def expand(b, pad=2):
+        return Bbox.from_bounds(b.x0 - pad, b.y0 - pad, b.width + 2 * pad, b.height + 2 * pad)
+
+    for _ in range(35):
         fig.canvas.draw()
         boxes = [a.get_window_extent(renderer) for a in anns]
         moved = 0
         for i, a in enumerate(anns):
             base = boxes[i]
+            base_exp = expand(base, 1.5)
 
             def conflicts(b):
                 n = 0
                 for j, b2 in enumerate(boxes):
-                    if j != i and b.overlaps(b2):
+                    if j != i and expand(b2, 1.5).overlaps(expand(b, 1.5)):
                         n += 1
                 for pb in point_boxes:
                     if b.overlaps(pb):
                         n += 1
                 return n
 
-            if conflicts(base) == 0:
+            if conflicts(base_exp) == 0:
                 continue
             odx, ody = a.xyann
-            best_off, best_conf = (odx, ody), conflicts(base)
+            best_off, best_conf = (odx, ody), conflicts(base_exp)
             for dx, dy in OFFSET_CANDIDATES:
                 if (dx, dy) == (odx, ody):
                     continue
                 shift = [(dx - odx) * dpi_scale, (dy - ody) * dpi_scale]
                 cand = Bbox.from_bounds(base.x0 + shift[0], base.y0 + shift[1],
                                         base.width, base.height)
-                c = conflicts(cand)
+                c = conflicts(expand(cand, 1.5))
                 if c < best_conf:
                     best_conf, best_off = c, (dx, dy)
             if best_off != (odx, ody):
@@ -226,13 +234,14 @@ def build_chart(rows, out_path):
                 continue
             marker = "o" if origin == "old_world" else "^"
             inferred = r["confidence"] == "inferred"
-            ax.scatter(r["jx"], r["jy"], s=130, marker=marker,
+            ax.scatter(r["jx"], r["jy"], s=150, marker=marker,
                        facecolors=("none" if inferred else color),
-                       edgecolors=color, linewidths=2.0 if inferred else 1.2,
+                       edgecolors=color, linewidths=2.2 if inferred else 1.4,
                        zorder=6)
             ann = ax.annotate(r["name"], xy=(r["jx"], r["jy"]),
-                              xytext=(9, 8), textcoords="offset points",
-                              fontsize=10, color="#1a1a1a", zorder=7)
+                              xytext=(8, 6), textcoords="offset points",
+                              fontsize=12, color="#1a1a1a", zorder=7,
+                              fontweight="medium")
             set_alignment(ann)
             anns.append((ann, r))
 
@@ -244,7 +253,7 @@ def build_chart(rows, out_path):
     renderer = fig.canvas.get_renderer()
     for ann, r in anns:
         dx, dy = ann.xyann
-        if math.hypot(dx, dy) < 20:
+        if math.hypot(dx, dy) < LEADER_DISTANCE_THRESHOLD:
             continue
         bbox = ann.get_window_extent(renderer)
         px, py = ax.transData.transform((r["jx"], r["jy"]))
@@ -255,12 +264,12 @@ def build_chart(rows, out_path):
 
     # Titles
     fig.suptitle("Old World & New World Botanical Medicines by Traditional Energetics",
-                 fontsize=22, fontweight="bold", y=0.965)
+                 fontsize=23, fontweight="bold", y=0.965)
     fig.text(0.5, 0.912,
              f"{len(rows)} botanicals · vertical: warming (top) → cooling (bottom) · "
              f"horizontal: moistening (left) → drying (right) · "
              f"0 = neutral, 3 = strong · hollow markers = inferred/conflicted",
-             ha="center", fontsize=12, color="dimgray")
+             ha="center", fontsize=13, color="dimgray")
 
     # Legend below the axes
     handles = []
