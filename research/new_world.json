@@ -1,112 +1,97 @@
 [
   {
-    "common_name": "Cayenne",
-    "latin": "Capsicum annuum",
+    "common_name": "Allspice",
+    "latin": "Pimenta dioica",
     "origin": "new_world",
     "temperature": "warming",
-    "temperature_degree": 3,
-    "temperature_note": "Rosalee de la Forêt: 'very intensely warming'; Evolutionary Herbalism: 'hot'. Degree 3 (hot/very warming).",
+    "temperature_degree": 2,
+    "temperature_note": "King's American Dispensatory describes pimento as a 'hot, aromatic stimulant'; Bountiful Herbs notes it was used 'to warm and settle the digestive tract'; Herbal Reality lists warming qualities. Degree 2 (moderately warming).",
     "moisture": "drying",
     "moisture_degree": 2,
-    "moisture_note": "Evolutionary Herbalism: 'heating, drying'; Rosalee: 'very intensely warming and drying'.",
-    "origin_note": "Native to southern North America / northern South America; domesticated in Mesoamerica ~6,000 years ago.",
+    "moisture_note": "Buck Hills Farm lists 'warming, drying, stimulating'; Scudder notes allspice is astringent. Degree 2 (moderately drying).",
+    "origin_note": "Native to the West Indies, southern Mexico, Central America and the Caribbean; Jamaica is the principal commercial source.",
     "confidence": "documented",
     "quotes": [
       {
         "claim": "temperature",
-        "text": "It creates a sensation of warmth, and finally of biting pungency, in the mouth, stomach, skin, or other part to which it is directly applied.",
-        "url": "https://www.henriettes-herb.com/eclectic/cook/CAPSICUM_ANNUUM.htm",
-        "title": "Capsicum Annuum. Capsicum, Cayenne Pepper, Red Pepper. | Henriette's Herbal Homepage"
+        "text": "Pimento is a hot, aromatic stimulant, and carminative, and may be used where such agents are indicated.",
+        "url": "https://www.henriettes-herb.com/eclectic/kings/pimenta.html",
+        "title": "Pimenta (U. S. P.)\u2014Pimenta. | Henriette's Herbal Homepage"
       },
       {
         "claim": "temperature",
-        "text": "Energetically, cayenne is very intensely warming and drying.",
-        "url": "https://www.learningherbs.com/blog/cayenne-uses",
-        "title": "Cayenne: An In-Depth Plant Monograph - LearningHerbs"
+        "text": "It appears in the physiomedicalist materia medica as a diffusive aromatic stimulant used to warm and settle the digestive tract.",
+        "url": "https://www.bountifulherbs.org/plants/allspice",
+        "title": "Allspice (Pimenta dioica): uses, energetics, safety and dosing | Bountiful Herbs"
+      },
+      {
+        "claim": "temperature",
+        "text": "Allspice has warming and opening qualities, and can be used to relieve indigestion, diarrhoea and wind, as well as to treat infections.",
+        "url": "https://www.herbalreality.com/herbalism/home-herbalism/the-secrets-of-your-spice-cabinet/",
+        "title": "The secrets of your spice cabinet | Home herbalism | Herbal Reality"
       },
       {
         "claim": "moisture",
-        "text": "Energetically, Cayenne is heating, drying, and stimulant, especially in the short term.",
-        "url": "https://www.evolutionaryherbalism.com/2025/06/11/cayenne-and-lobelia/",
-        "title": "The Archetypal Stimulant and Relaxant: Cayenne and Lobelia - Evolutionary Herbalism"
+        "text": "**Energetics:** Warming, drying, stimulating.",
+        "url": "https://buckhillsfarm.com/herbs-healing/materia-medica/allspice/",
+        "title": "All about allspice | Buck Hills Farm"
+      },
+      {
+        "claim": "moisture",
+        "text": "Allspice is stimulant, diaphoretic, stomachic, and astringent.",
+        "url": "https://www.henriettes-herb.com/eclectic/scudder1898/pimenta.html",
+        "title": "Pimento. | Henriette's Herbal Homepage"
       },
       {
         "claim": "origin",
-        "text": "with domestication dating back to around 6,000 years ago in regions of Mexico.",
-        "url": "https://en.wikipedia.org/wiki/Capsicum_annuum",
-        "title": "Capsicum annuum - Wikipedia"
+        "text": "Allspice is the dried unripe berry of an evergreen tree native to the West Indies, southern Mexico, and Central America",
+        "url": "https://www.bountifulherbs.org/plants/allspice",
+        "title": "Allspice (Pimenta dioica): uses, energetics, safety and dosing | Bountiful Herbs"
+      },
+      {
+        "claim": "origin",
+        "text": "SOURCE.\u2014West Indies, Mexico, and South America, the principal source being Jamaica, from which it has received the name of Jamaica pepper.",
+        "url": "https://www.henriettes-herb.com/eclectic/sayre/pimenta.html",
+        "title": "372. Pimenta, N. F.\u2014Allspice. | Henriette's Herbal Homepage"
+      },
+      {
+        "claim": "origin",
+        "text": "The native range of this species is S. Mexico to Central America, Caribbean.",
+        "url": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:196799-2/general-information",
+        "title": "Pimenta dioica (L.) Merr. | Plants of the World Online | Kew Science"
       }
     ]
   },
   {
-    "common_name": "Osha",
-    "latin": "Ligusticum porteri",
+    "common_name": "American ginseng",
+    "latin": "Panax quinquefolius",
     "origin": "new_world",
-    "temperature": "warming",
+    "temperature": "cooling",
     "temperature_degree": 2,
-    "temperature_note": "Tilgner (ND): 'Tendencies: Drying, warming'; grasproot database: 'Energetics warming, drying'.",
-    "moisture": "drying",
+    "temperature_note": "Mountain Rose Herbs monograph: 'American ginseng is cooling and moistening' \u2014 the classic cool contrast to warming Asian ginseng.",
+    "moisture": "moistening",
     "moisture_degree": 2,
-    "moisture_note": "Tilgner (ND): 'Drying, warming'; Moore's specific indications picture dry fevers, dry hot mucosa.",
-    "origin_note": "Native to the Rocky Mountain region of western North America.",
+    "moisture_note": "Mountain Rose Herbs: 'cooling/moistening energetics'; in Chinese Medicine it 'moisturizes the system and reduces heat'.",
+    "origin_note": "Native to the eastern United States and southeastern Canada.",
     "confidence": "documented",
     "quotes": [
       {
         "claim": "temperature",
-        "text": "**Taste/smell**: Aromatic. **Tendencies**: Drying, warming.",
-        "url": "https://youarethehealer.org/herbal-medicine/herbs-a-z/listed-by-common-name/osha-ligusticum-porteri/",
-        "title": "Osha - Ligusticum porteri - You Are The Healer (Sharol Tilgner, ND)"
+        "text": "American ginseng is cooling and moistening.",
+        "url": "https://blog.mountainroseherbs.com/american-ginseng-monograph-ethical-usage",
+        "title": "American Ginseng: An At-Risk Plant Monograph - Mountain Rose Herbs"
       },
       {
         "claim": "moisture",
-        "text": "**Tendencies**: Drying, warming.",
-        "url": "https://youarethehealer.org/herbal-medicine/herbs-a-z/listed-by-common-name/osha-ligusticum-porteri/",
-        "title": "Osha - Ligusticum porteri - You Are The Healer (Sharol Tilgner, ND)"
+        "text": "paired with its gentleness and cooling/moistening energetics make it a truly special plant to work with.",
+        "url": "https://blog.mountainroseherbs.com/american-ginseng-monograph-ethical-usage",
+        "title": "American Ginseng: An At-Risk Plant Monograph - Mountain Rose Herbs"
       },
       {
         "claim": "origin",
-        "text": "Native to the Rocky Mountain region of western North America (Colorado, New Mexico, Utah, Arizona)",
-        "url": "https://grasproot.com/herbs/osha",
-        "title": "Osha: Benefits, Side Effects, Interactions & Dosage — Grasproot"
-      }
-    ]
-  },
-  {
-    "common_name": "Prickly ash",
-    "latin": "Zanthoxylum americanum",
-    "origin": "new_world",
-    "temperature": "warming",
-    "temperature_degree": 2,
-    "temperature_note": "Cook: 'pungent and heating... leaves behind a warm impression'; Herbal Reality: 'warming and stimulating'; Yarnell (ND): warming effect.",
-    "moisture": "drying",
-    "moisture_degree": 2,
-    "moisture_note": "LearningHerbs monograph: 'Energetics: Warming, drying'; grasproot: warming herb for cold stagnant patterns.",
-    "origin_note": "Native to central and eastern portions of the United States and Canada.",
-    "confidence": "documented",
-    "quotes": [
-      {
-        "claim": "temperature",
-        "text": "It is much more pungent and heating than zingiber, and much less so than capsicum;",
-        "url": "https://www.henriettes-herb.com/eclectic/cook/XANTHOXYLUM_FRAXINEUM.htm",
-        "title": "Xanthoxylum Fraxineum - Cook's Physiomedical Dispensatory"
-      },
-      {
-        "claim": "temperature",
-        "text": "Prickly ash is a warming and stimulating North American herb",
-        "url": "https://www.herbalreality.com/herb/prickly-ash/",
-        "title": "Prickly Ash: Medicinal Benefits, Safety, Uses | Herbal Reality"
-      },
-      {
-        "claim": "moisture",
-        "text": "**Energetics:** Warming, drying",
-        "url": "https://www.learningherbs.com/blog/prickly-ash-uses",
-        "title": "Prickly Ash Uses and Plant Monograph - LearningHerbs"
-      },
-      {
-        "claim": "origin",
-        "text": "is an aromatic shrub or small tree native to central and eastern portions of the United States and Canada.",
-        "url": "https://en.wikipedia.org/wiki/Zanthoxylum_americanum",
-        "title": "Zanthoxylum americanum - Wikipedia"
+        "text": "_Panax quinquefolius_ is native to the eastern United States and southeastern Canada",
+        "url": "https://en.wikipedia.org/wiki/Panax_quinquefolius",
+        "title": "Panax quinquefolius - Wikipedia"
       }
     ]
   },
@@ -150,375 +135,6 @@
     ]
   },
   {
-    "common_name": "Yerba santa",
-    "latin": "Eriodictyon californicum",
-    "origin": "new_world",
-    "temperature": "warming",
-    "temperature_degree": 2,
-    "temperature_note": "Artemis Temple Herbs: 'warming and drying in nature'; Bountiful Herbs tags: warming; King's: aromatic, slightly acrid taste.",
-    "moisture": "drying",
-    "moisture_degree": 2,
-    "moisture_note": "Artemis Temple: caution in dry conditions 'due to its drying effects'; Moore used it for humid expectoration.",
-    "origin_note": "Native to western North America, particularly California and Oregon.",
-    "confidence": "documented",
-    "quotes": [
-      {
-        "claim": "temperature",
-        "text": "Yerba Santa is considered warming and drying in nature.",
-        "url": "https://herbs.artemis-temple.com/monographs/eriodictyon-californicum/",
-        "title": "Eriodictyon californicum monograph - Artemis Temple Herbs"
-      },
-      {
-        "claim": "moisture",
-        "text": "Caution is advised in individuals with dry or inflammatory conditions due to its drying effects.",
-        "url": "https://herbs.artemis-temple.com/monographs/eriodictyon-californicum/",
-        "title": "Eriodictyon californicum monograph - Artemis Temple Herbs"
-      },
-      {
-        "claim": "origin",
-        "text": "This woody shrub is native to western North America, particularly California, Oregon, and Nevada.",
-        "url": "https://herbs.artemis-temple.com/monographs/eriodictyon-californicum/",
-        "title": "Eriodictyon californicum monograph - Artemis Temple Herbs"
-      }
-    ]
-  },
-  {
-    "common_name": "Sassafras",
-    "latin": "Sassafras albidum",
-    "origin": "new_world",
-    "temperature": "warming",
-    "temperature_degree": 2,
-    "temperature_note": "Cook: bark 'aromatic and warming'; King's: 'Sassafras is a warm, aromatic stimulant'.",
-    "moisture": "drying",
-    "moisture_degree": 2,
-    "moisture_note": "Only grasproot states drying explicitly ('Energetics warming, drying'); classical sources describe a warm aromatic stimulant-diaphoretic, a class that is drying in Western energetics. Moisture confidence inferred.",
-    "origin_note": "Native to eastern North America.",
-    "confidence": "inferred",
-    "quotes": [
-      {
-        "claim": "temperature",
-        "text": "The inner bark of the trunk, and especially the bark of the root, is aromatic and warming, with a pleasant taste peculiar to itself.",
-        "url": "https://www.henriettes-herb.com/eclectic/cook/SASSAFRAS_OFFICINALE.htm",
-        "title": "Sassafras officinale. Sassafras. | Henriette's Herbal Homepage"
-      },
-      {
-        "claim": "temperature",
-        "text": "Sassafras is a warm, aromatic stimulant, alterative, diaphoretic, and diuretic.",
-        "url": "https://www.henriettes-herb.com/eclectic/kings/sassafras.html",
-        "title": "Sassafras - King's American Dispensatory"
-      },
-      {
-        "claim": "moisture",
-        "text": "Energeticswarming, drying",
-        "url": "https://grasproot.com/herbs/sassafras",
-        "title": "Sassafras - Grasproot"
-      },
-      {
-        "claim": "origin",
-        "text": "While native to North America, it is significant to the economic, medical, and cultural history of both Europe and North America.",
-        "url": "https://en.wikipedia.org/wiki/Sassafras_albidum",
-        "title": "Sassafras albidum - Wikipedia"
-      }
-    ]
-  },
-  {
-    "common_name": "Pleurisy root",
-    "latin": "Asclepias tuberosa",
-    "origin": "new_world",
-    "temperature": "cooling",
-    "temperature_degree": 2,
-    "temperature_note": "Herbal Reality: 'cooling and moistening... suited to hot and dry ailments'; Felter: softening/moistening reduces fever heat. CONFLICT: candidate list guessed warm & drying, but Eclectic and modern sources agree on cooling.",
-    "moisture": "moistening",
-    "moisture_degree": 2,
-    "moisture_note": "Herbal Reality: 'cooling and moistening'; Felter: 'By softening and moistening the skin, temperature is safely reduced'.",
-    "origin_note": "Native to south east Canada, through most states in North America, and Mexico.",
-    "confidence": "documented",
-    "quotes": [
-      {
-        "claim": "temperature",
-        "text": "Pleurisy root is cooling and moistening, suited to hot and dry ailments, particularly conditions in the lungs",
-        "url": "https://www.herbalreality.com/herb/pleurisy-root/",
-        "title": "Pleurisy Root: Medicinal Benefits, Safety, Uses | Herbal Reality"
-      },
-      {
-        "claim": "moisture",
-        "text": "By softening and moistening the skin, temperature is safely reduced.",
-        "url": "https://www.henriettes-herb.com/eclectic/felter/asclepias-tube.html",
-        "title": "Asclepias Tuberosa - Felter's Materia Medica"
-      },
-      {
-        "claim": "origin",
-        "text": "Pleurisy root is native to south east Canada, and through most states in North America, and Mexico",
-        "url": "https://www.herbalreality.com/herb/pleurisy-root/",
-        "title": "Pleurisy Root: Medicinal Benefits, Safety, Uses | Herbal Reality"
-      }
-    ]
-  },
-  {
-    "common_name": "Yerba mansa",
-    "latin": "Anemopsis californica",
-    "origin": "new_world",
-    "temperature": "warming",
-    "temperature_degree": 2,
-    "temperature_note": "Herbal Reality: 'Used as a warming, drying medicine for catarrhal states... stagnant mucous membranes'; Bountiful Herbs tags: warming.",
-    "moisture": "drying",
-    "moisture_degree": 3,
-    "moisture_note": "Herbal Reality: 'Very drying, so unsuitable for long-term use or very high doses'; also tagged astringent and Hot.",
-    "origin_note": "Ancient wetland plant of Mexico and the Southwestern United States.",
-    "confidence": "documented",
-    "quotes": [
-      {
-        "claim": "temperature",
-        "text": "Used as a warming, drying medicine for catarrhal states, wounds, sore throats and stagnant mucous membranes.",
-        "url": "https://www.herbalreality.com/herb/yerba-mansa/",
-        "title": "Yerba Mansa: Medicinal Benefits, Safety, Uses | Herbal Reality"
-      },
-      {
-        "claim": "moisture",
-        "text": "Very drying, so unsuitable for long-term use or very high doses",
-        "url": "https://www.herbalreality.com/herb/yerba-mansa/",
-        "title": "Yerba Mansa: Medicinal Benefits, Safety, Uses | Herbal Reality"
-      },
-      {
-        "claim": "origin",
-        "text": "Yerba mansa is an ancient wetland plant of Mexico and the Southwestern United States, rooted in riparian margins, ciénegas, alkaline marshes and slow-moving waters.",
-        "url": "https://www.herbalreality.com/herb/yerba-mansa/",
-        "title": "Yerba Mansa: Medicinal Benefits, Safety, Uses | Herbal Reality"
-      }
-    ]
-  },
-  {
-    "common_name": "Slippery elm",
-    "latin": "Ulmus rubra",
-    "origin": "new_world",
-    "temperature": "cooling",
-    "temperature_degree": 2,
-    "temperature_note": "Herbal Reality: 'cooling and moistening demulcent properties'.",
-    "moisture": "moistening",
-    "moisture_degree": 2,
-    "moisture_note": "Cook: inner bark 'very mucilaginous... acts soothingly upon all mucous membranes' (demulcent = moistening).",
-    "origin_note": "Small tree native to northern parts of America (eastern North America).",
-    "confidence": "documented",
-    "quotes": [
-      {
-        "claim": "temperature",
-        "text": "The cooling and moistening demulcent properties are largely due to the high levels of mucilage found in the bark",
-        "url": "https://www.herbalreality.com/herb/slippery-elm/",
-        "title": "Slippery Elm: Medicinal Benefits, Safety, Uses | Herbal Reality"
-      },
-      {
-        "claim": "moisture",
-        "text": "The inner bark is of a sweetish taste, mild odor, very mucilaginous, and slightly nutritious.",
-        "url": "https://www.henriettes-herb.com/eclectic/cook/ULMUS_FULVA.htm",
-        "title": "Ulmus Fulva - Cook's Physiomedical Dispensatory"
-      },
-      {
-        "claim": "origin",
-        "text": "The elm is a small tree native to Northern parts of America, but is now naturalised across Europe.",
-        "url": "https://www.herbalreality.com/herb/slippery-elm/",
-        "title": "Slippery Elm: Medicinal Benefits, Safety, Uses | Herbal Reality"
-      }
-    ]
-  },
-  {
-    "common_name": "American ginseng",
-    "latin": "Panax quinquefolius",
-    "origin": "new_world",
-    "temperature": "cooling",
-    "temperature_degree": 2,
-    "temperature_note": "Mountain Rose Herbs monograph: 'American ginseng is cooling and moistening' — the classic cool contrast to warming Asian ginseng.",
-    "moisture": "moistening",
-    "moisture_degree": 2,
-    "moisture_note": "Mountain Rose Herbs: 'cooling/moistening energetics'; in Chinese Medicine it 'moisturizes the system and reduces heat'.",
-    "origin_note": "Native to the eastern United States and southeastern Canada.",
-    "confidence": "documented",
-    "quotes": [
-      {
-        "claim": "temperature",
-        "text": "American ginseng is cooling and moistening.",
-        "url": "https://blog.mountainroseherbs.com/american-ginseng-monograph-ethical-usage",
-        "title": "American Ginseng: An At-Risk Plant Monograph - Mountain Rose Herbs"
-      },
-      {
-        "claim": "moisture",
-        "text": "paired with its gentleness and cooling/moistening energetics make it a truly special plant to work with.",
-        "url": "https://blog.mountainroseherbs.com/american-ginseng-monograph-ethical-usage",
-        "title": "American Ginseng: An At-Risk Plant Monograph - Mountain Rose Herbs"
-      },
-      {
-        "claim": "origin",
-        "text": "_Panax quinquefolius_ is native to the eastern United States and southeastern Canada",
-        "url": "https://en.wikipedia.org/wiki/Panax_quinquefolius",
-        "title": "Panax quinquefolius - Wikipedia"
-      }
-    ]
-  },
-  {
-    "common_name": "Prickly pear",
-    "latin": "Opuntia spp.",
-    "origin": "new_world",
-    "temperature": "cooling",
-    "temperature_degree": 2,
-    "temperature_note": "LearningHerbs monograph: 'Energetics: cooling, moistening'; grasproot: 'Cooling, moistening, and mucilaginous'.",
-    "moisture": "moistening",
-    "moisture_degree": 2,
-    "moisture_note": "Grasproot: nopal 'cooling, moistening, and mucilaginous' — water element, draws moisture into dry inflamed conditions.",
-    "origin_note": "Prickly pear cactus domesticated in central Mexico 8,000-9,000 years ago; Opuntia is native to the Americas.",
-    "confidence": "documented",
-    "quotes": [
-      {
-        "claim": "temperature",
-        "text": "cooling, moistening",
-        "url": "https://www.learningherbs.com/blog/prickly-pear-uses",
-        "title": "Prickly Pear Uses and Plant Monograph - LearningHerbs"
-      },
-      {
-        "claim": "moisture",
-        "text": "Cooling, moistening, and mucilaginous.",
-        "url": "https://grasproot.com/herbs/nopal",
-        "title": "Nopal (Prickly Pear) - Grasproot"
-      },
-      {
-        "claim": "origin",
-        "text": "Between 8,000 and 9,000 years ago, the Opuntia prickly pear cactus was domesticated in central Mexico",
-        "url": "https://en.wikipedia.org/wiki/Opuntia",
-        "title": "Opuntia - Wikipedia"
-      }
-    ]
-  },
-  {
-    "common_name": "Devil's club",
-    "latin": "Oplopanax horridus",
-    "origin": "new_world",
-    "temperature": "warming",
-    "temperature_degree": 2,
-    "temperature_note": "Kloos (via Herbal Academy): 'slightly warming expectorant'; LearningHerbs: 'warming'. Degree set 2 per LearningHerbs, though Kloos says slightly.",
-    "moisture": "drying",
-    "moisture_degree": 1,
-    "moisture_note": "CONFLICT: LearningHerbs 'Energetics: warming, drying' vs grasproot 'Energetics: warming, neutral'. Drying degree 1, confidence inferred; bitter/slightly acrid taste supports mild drying.",
-    "origin_note": "Grows in northern Oregon, Washington, British Columbia, and Alaska; Pacific Northwest rainforest shrub.",
-    "confidence": "inferred",
-    "quotes": [
-      {
-        "claim": "temperature",
-        "text": "Sweet, spicy, saponaceous, and pungent, this plant is a slightly warming expectorant supportive to the adrenal and respiratory systems",
-        "url": "https://theherbalacademy.com/blog/devils-club/",
-        "title": "Adding Devil's Club to your Materia Medica - Herbal Academy"
-      },
-      {
-        "claim": "moisture",
-        "text": "**Energetics:** warming, drying",
-        "url": "https://www.learningherbs.com/blog/devils-club-uses",
-        "title": "Devil's Club Uses and Plant Profile - LearningHerbs"
-      },
-      {
-        "claim": "origin",
-        "text": "It thrives in moist woods, with deep, wet, well-drained soil, and grows in northern Oregon, Washington, British Columbia, and Alaska.",
-        "url": "https://theherbalacademy.com/blog/devils-club/",
-        "title": "Adding Devil's Club to your Materia Medica - Herbal Academy"
-      }
-    ]
-  },
-  {
-    "common_name": "Echinacea",
-    "latin": "Echinacea purpurea / E. angustifolia",
-    "origin": "new_world",
-    "temperature": "cooling",
-    "temperature_degree": 2,
-    "temperature_note": "LearningHerbs: 'energetically cooling in nature and is used for signs of heat'.",
-    "moisture": "drying",
-    "moisture_degree": 1,
-    "moisture_note": "LearningHerbs: 'Because it stimulates body secretions, it is also somewhat drying' — mild (degree 1).",
-    "origin_note": "Endemic to North America; grew abundantly throughout the eastern states and mid-continent.",
-    "confidence": "documented",
-    "quotes": [
-      {
-        "claim": "temperature",
-        "text": "Echinacea is energetically cooling in nature and is used for signs of heat, most notably with infections.",
-        "url": "https://www.learningherbs.com/blog/echinacea-uses",
-        "title": "Echinacea: An In-Depth Plant Monograph - LearningHerbs"
-      },
-      {
-        "claim": "moisture",
-        "text": "Because it stimulates body secretions, it is also somewhat drying.",
-        "url": "https://www.learningherbs.com/blog/echinacea-uses",
-        "title": "Echinacea: An In-Depth Plant Monograph - LearningHerbs"
-      },
-      {
-        "claim": "origin",
-        "text": "Echinacea is endemic to North America. Before it was over-harvested, it grew abundantly throughout the eastern states and the middle of the continent.",
-        "url": "https://www.learningherbs.com/blog/echinacea-uses",
-        "title": "Echinacea: An In-Depth Plant Monograph - LearningHerbs"
-      }
-    ]
-  },
-  {
-    "common_name": "Goldenseal",
-    "latin": "Hydrastis canadensis",
-    "origin": "new_world",
-    "temperature": "cooling",
-    "temperature_degree": 3,
-    "temperature_note": "LearningHerbs: 'In Western Herbalism, Goldenseal is bitter, cold, and astringent' — cold, degree 3.",
-    "moisture": "drying",
-    "moisture_degree": 2,
-    "moisture_note": "LearningHerbs: 'As an astringent herb, it tones and tightens mucous membranes'; Cook: arrests undue mucous discharges.",
-    "origin_note": "Native to North America (eastern deciduous forests).",
-    "confidence": "documented",
-    "quotes": [
-      {
-        "claim": "temperature",
-        "text": "In Western Herbalism, Goldenseal is bitter, cold, and astringent.",
-        "url": "https://www.learningherbs.com/blog/goldenseal-uses",
-        "title": "Goldenseal: An In-Depth Plant Monograph - LearningHerbs"
-      },
-      {
-        "claim": "moisture",
-        "text": "As an astringent herb, it tones and tightens mucous membranes.",
-        "url": "https://www.learningherbs.com/blog/goldenseal-uses",
-        "title": "Goldenseal: An In-Depth Plant Monograph - LearningHerbs"
-      },
-      {
-        "claim": "origin",
-        "text": "native to North America. It may be distinguished by its thick, yellow knotted",
-        "url": "https://en.wikipedia.org/wiki/Hydrastis_canadensis",
-        "title": "Hydrastis canadensis - Wikipedia"
-      }
-    ]
-  },
-  {
-    "common_name": "Oregon grape",
-    "latin": "Berberis aquifolium",
-    "origin": "new_world",
-    "temperature": "cooling",
-    "temperature_degree": 2,
-    "temperature_note": "LearningHerbs: 'The roots are both cooling and drying and are often used to release heat'.",
-    "moisture": "drying",
-    "moisture_degree": 2,
-    "moisture_note": "LearningHerbs: bitter/sour roots 'end result is the loss of fluid, which makes most bitter and sour herbs drying in a constitutional sense'.",
-    "origin_note": "Native of the western United States, Colorado to the Pacific coast, abundant in Oregon and northern California.",
-    "confidence": "documented",
-    "quotes": [
-      {
-        "claim": "temperature",
-        "text": "The roots are both cooling and drying and are often used to release heat in both acute and chronic conditions.",
-        "url": "https://www.learningherbs.com/blog/oregon-grape-uses",
-        "title": "Oregon Grape: An In-Depth Plant Monograph - LearningHerbs"
-      },
-      {
-        "claim": "moisture",
-        "text": "the end result is the loss of fluid, which makes most bitter and sour herbs drying in a constitutional sense.",
-        "url": "https://www.learningherbs.com/blog/oregon-grape-uses",
-        "title": "Oregon Grape: An In-Depth Plant Monograph - LearningHerbs"
-      },
-      {
-        "claim": "origin",
-        "text": "native of the western section of the United States. It grows from Colorado to the Pacific Ocean, and is especially abundant in Oregon",
-        "url": "https://www.henriettes-herb.com/eclectic/kings/berberis-aqui.html",
-        "title": "Berberis (Mahonia) Aquifolium - King's American Dispensatory"
-      }
-    ]
-  },
-  {
     "common_name": "Black cohosh",
     "latin": "Actaea racemosa",
     "origin": "new_world",
@@ -527,7 +143,7 @@
     "temperature_note": "Herbal Reality: 'Black Cohosh has a pungent, mildly bitter cooling effect'; 'A pungent cooling medicine'.",
     "moisture": "drying",
     "moisture_degree": 1,
-    "moisture_note": "Cook: 'almost purely relaxant, leaving behind only a trifling astringent impression on mucous membranes' — mild drying (degree 1).",
+    "moisture_note": "Cook: 'almost purely relaxant, leaving behind only a trifling astringent impression on mucous membranes' \u2014 mild drying (degree 1).",
     "origin_note": "Native to the deciduous woodlands of North America.",
     "confidence": "documented",
     "quotes": [
@@ -618,78 +234,12 @@
     ]
   },
   {
-    "common_name": "Passionflower",
-    "latin": "Passiflora incarnata",
-    "origin": "new_world",
-    "temperature": "cooling",
-    "temperature_degree": 1,
-    "temperature_note": "LearningHerbs (Rosalee de la Forêt): 'It is slightly cooling (although some herbalists consider it neutral)'. Her own summary field lists 'Energetics: neutral' — slight cooling at best (degree 1).",
-    "moisture": "drying",
-    "moisture_degree": 1,
-    "moisture_note": "Rosalee: 'and slightly drying (again, close to neutral)' — degree 1. CONFLICT: the same article's field says neutral.",
-    "origin_note": "The wild maypop is a vine native to the southeastern United States extending into the central US.",
-    "confidence": "inferred",
-    "quotes": [
-      {
-        "claim": "temperature",
-        "text": "passionflower is fairly neutral. It has a slightly bitter taste. It is slightly cooling (although some herbalists consider it neutral)",
-        "url": "https://www.learningherbs.com/blog/passionflower-uses",
-        "title": "Passionflower: An In-Depth Plant Monograph - LearningHerbs"
-      },
-      {
-        "claim": "moisture",
-        "text": "It is slightly cooling (although some herbalists consider it neutral) and slightly drying (again, close to neutral).",
-        "url": "https://www.learningherbs.com/blog/passionflower-uses",
-        "title": "Passionflower: An In-Depth Plant Monograph - LearningHerbs"
-      },
-      {
-        "claim": "origin",
-        "text": "The wild maypop is an aggressive vine native to the southeastern United States extending into the central US",
-        "url": "https://en.wikipedia.org/wiki/Passiflora_incarnata",
-        "title": "Passiflora incarnata - Wikipedia"
-      }
-    ]
-  },
-  {
-    "common_name": "Witch hazel",
-    "latin": "Hamamelis virginiana",
-    "origin": "new_world",
-    "temperature": "cooling",
-    "temperature_degree": 1,
-    "temperature_note": "Herbal Reality key energetics summary: 'Cool, Dry, Tonifying, Astringent' — cool (degree 1).",
-    "moisture": "drying",
-    "moisture_degree": 2,
-    "moisture_note": "Cook: leaves 'a mild but reliable astringent'; Herbal Reality key energetics: dry/astringent.",
-    "origin_note": "Native to North America, Canada and Mexico.",
-    "confidence": "documented",
-    "quotes": [
-      {
-        "claim": "temperature",
-        "text": "Key energetics summary Cool Dry Tonifying Astringent",
-        "url": "https://www.herbalreality.com/herb/witch-hazel/",
-        "title": "Witch Hazel: Medicinal Benefits, Safety, Uses | Herbal Reality"
-      },
-      {
-        "claim": "moisture",
-        "text": "The _leaves_ of this shrub are a mild but reliable astringent, with gentle tonic qualities.",
-        "url": "https://www.henriettes-herb.com/eclectic/cook/HAMAMELIS_VIRGINIANA.htm",
-        "title": "Hamamelis Virginiana - Cook's Physiomedical Dispensatory"
-      },
-      {
-        "claim": "origin",
-        "text": "Witch hazel is native to North America, Canada and Mexico, and propagated throughout Europe and the UK",
-        "url": "https://www.herbalreality.com/herb/witch-hazel/",
-        "title": "Witch Hazel: Medicinal Benefits, Safety, Uses | Herbal Reality"
-      }
-    ]
-  },
-  {
     "common_name": "Cascara sagrada",
     "latin": "Frangula purshiana",
     "origin": "new_world",
     "temperature": "cooling",
     "temperature_degree": 2,
-    "temperature_note": "Herbalist Lior monograph: 'Energetics — Temperature: Cooling' (intensely bitter).",
+    "temperature_note": "Herbalist Lior monograph: 'Energetics \u2014 Temperature: Cooling' (intensely bitter).",
     "moisture": "drying",
     "moisture_degree": 2,
     "moisture_note": "Herbalist Lior: 'Long term use of cascara sagrada can have a drying effect on the body'; 'Fluids: Drying'.",
@@ -713,6 +263,45 @@
         "text": "Cascara Sagrada is native to the Pacific Northwest and grows in zones 4a-9b.",
         "url": "https://herbalistlior.substack.com/p/cascara-sagrada-a-stimulant-laxative",
         "title": "Cascara Sagrada: A Stimulant Laxative - Herbalist Lior"
+      }
+    ]
+  },
+  {
+    "common_name": "Cayenne",
+    "latin": "Capsicum annuum",
+    "origin": "new_world",
+    "temperature": "warming",
+    "temperature_degree": 3,
+    "temperature_note": "Rosalee de la For\u00eat: 'very intensely warming'; Evolutionary Herbalism: 'hot'. Degree 3 (hot/very warming).",
+    "moisture": "drying",
+    "moisture_degree": 2,
+    "moisture_note": "Evolutionary Herbalism: 'heating, drying'; Rosalee: 'very intensely warming and drying'.",
+    "origin_note": "Native to southern North America / northern South America; domesticated in Mesoamerica ~6,000 years ago.",
+    "confidence": "documented",
+    "quotes": [
+      {
+        "claim": "temperature",
+        "text": "It creates a sensation of warmth, and finally of biting pungency, in the mouth, stomach, skin, or other part to which it is directly applied.",
+        "url": "https://www.henriettes-herb.com/eclectic/cook/CAPSICUM_ANNUUM.htm",
+        "title": "Capsicum Annuum. Capsicum, Cayenne Pepper, Red Pepper. | Henriette's Herbal Homepage"
+      },
+      {
+        "claim": "temperature",
+        "text": "Energetically, cayenne is very intensely warming and drying.",
+        "url": "https://www.learningherbs.com/blog/cayenne-uses",
+        "title": "Cayenne: An In-Depth Plant Monograph - LearningHerbs"
+      },
+      {
+        "claim": "moisture",
+        "text": "Energetically, Cayenne is heating, drying, and stimulant, especially in the short term.",
+        "url": "https://www.evolutionaryherbalism.com/2025/06/11/cayenne-and-lobelia/",
+        "title": "The Archetypal Stimulant and Relaxant: Cayenne and Lobelia - Evolutionary Herbalism"
+      },
+      {
+        "claim": "origin",
+        "text": "with domestication dating back to around 6,000 years ago in regions of Mexico.",
+        "url": "https://en.wikipedia.org/wiki/Capsicum_annuum",
+        "title": "Capsicum annuum - Wikipedia"
       }
     ]
   },
@@ -750,35 +339,176 @@
     ]
   },
   {
-    "common_name": "Saw palmetto",
-    "latin": "Serenoa repens",
+    "common_name": "Cocoa",
+    "latin": "Theobroma cacao",
     "origin": "new_world",
     "temperature": "warming",
-    "temperature_degree": 2,
-    "temperature_note": "LearningHerbs monograph (Christa Sinadinos): 'Energetics: warm, moistening (unctuous)'. CONFLICT: candidate list guessed cool & drying; Bountiful Herbs tags read 'Warming Drying'. Sinadinos (25-yr clinician) weighted for the warm/moist reading of the unctuous, sweet, umami berries.",
+    "temperature_degree": 1,
+    "temperature_note": "Most sources classify cacao as warming/moistening (LearningHerbs lists 'warming'; Yantra Herbs lists 'Warming'; Herbal Reality's key summary says Warm). However, Herbal Reality's body text notes cacao 'can be considered as cooling and drying, as is commonly attributed to bitter plants,' and Organic Olivia lists it as 'mildly cooling.' Nitty Gritty Life calls it 'slightly warming.' Confidence inferred due to conflict; degree kept mild.",
     "moisture": "moistening",
-    "moisture_degree": 2,
-    "moisture_note": "Sinadinos: 'moistening (unctuous)' — oily/demulcent berry; Bountiful Herbs reads drying (conflict noted). Confidence inferred.",
-    "origin_note": "Long-lived shrubby palm endemic to the southeastern U.S.",
+    "moisture_degree": 1,
+    "moisture_note": "Majority of sources list moistening (LearningHerbs lists 'moistening'; Yantra Herbs lists 'moistening'; Herbal Reality key summary says Moist). Conflicting evidence: Organic Olivia says 'drying'; Herbal Reality body text says 'cooling and drying'; Nitty Gritty Life notes dry cacao nibs/powder but moist cocoa butter. Confidence inferred due to conflict; degree kept mild.",
+    "origin_note": "Native to the lowland rainforests of the Amazon and Orinoco river basins in tropical South America. Genetic and archaeological evidence places the center of origin in the Upper Amazon region (modern Ecuador/Peru/Colombia/Brazil), with domestication by at least 5,300 years ago.",
     "confidence": "inferred",
     "quotes": [
       {
         "claim": "temperature",
-        "text": "warm, moistening (unctuous)",
-        "url": "https://www.learningherbs.com/blog/saw-palmetto-uses",
-        "title": "Saw Palmetto: An In-Depth Plant Monograph - LearningHerbs"
+        "text": "**Energetics:** warming, moistening",
+        "url": "https://www.learningherbs.com/blog/cacao-uses",
+        "title": "Cacao Uses and Plant Profile - LearningHerbs"
+      },
+      {
+        "claim": "temperature",
+        "text": "**Energetics:** Warming, moistening, stimulating.",
+        "url": "https://www.yantraherbs.com/journal/theobroma-cacao-monograph",
+        "title": "THEOBROMA CACAO MONOGRAPH - Yantra Herbs"
+      },
+      {
+        "claim": "temperature",
+        "text": "**Energetics:** _slightly warming, dry (cacao nibs/powder), moist (cocoa butter)_",
+        "url": "https://nittygrittylife.com/cacao-damiana-rose-chocolate-hearts/",
+        "title": "Cardiovascular Herbs: Cacao & Damiana Rose Chocolate Hearts - Nitty Gritty Life"
+      },
+      {
+        "claim": "temperature",
+        "text": "**Energetics:** mildly cooling, drying",
+        "url": "https://www.organicolivia.com/blogs/herbalism/meet-the-herb-cacao",
+        "title": "Meet the Herb: Cacao - Organic Olivia"
       },
       {
         "claim": "moisture",
-        "text": "moistening (unctuous)",
-        "url": "https://www.learningherbs.com/blog/saw-palmetto-uses",
-        "title": "Saw Palmetto: An In-Depth Plant Monograph - LearningHerbs"
+        "text": "**Energetics:** warming, moistening",
+        "url": "https://www.learningherbs.com/blog/cacao-uses",
+        "title": "Cacao Uses and Plant Profile - LearningHerbs"
+      },
+      {
+        "claim": "moisture",
+        "text": "**Energetics:** Warming, moistening, stimulating.",
+        "url": "https://www.yantraherbs.com/journal/theobroma-cacao-monograph",
+        "title": "THEOBROMA CACAO MONOGRAPH - Yantra Herbs"
+      },
+      {
+        "claim": "moisture",
+        "text": "**Energetics:** _slightly warming, dry (cacao nibs/powder), moist (cocoa butter)_",
+        "url": "https://nittygrittylife.com/cacao-damiana-rose-chocolate-hearts/",
+        "title": "Cardiovascular Herbs: Cacao & Damiana Rose Chocolate Hearts - Nitty Gritty Life"
+      },
+      {
+        "claim": "moisture",
+        "text": "Cacao can be considered as cooling and drying, as is commonly attributed to bitter plants.",
+        "url": "https://www.herbalreality.com/herb/cacao/",
+        "title": "Cacao (Theobroma cacao): Benefits, Uses, Safety | Herbal Reality"
       },
       {
         "claim": "origin",
-        "text": "Saw palmetto is a long-lived, shrubby palm endemic to the southeastern U.S.",
-        "url": "https://www.learningherbs.com/blog/saw-palmetto-uses",
-        "title": "Saw Palmetto: An In-Depth Plant Monograph - LearningHerbs"
+        "text": "Native to lowland rainforests of the Amazon and Orinoco river basins",
+        "url": "https://www.britannica.com/plant/cacao",
+        "title": "Cacao | Description, Cultivation, Pests, & Diseases | Britannica"
+      },
+      {
+        "claim": "origin",
+        "text": "Native to the Amazon Valley (Rios Napo, Putumayo and Amazonas)",
+        "url": "https://www.yantraherbs.com/journal/theobroma-cacao-monograph",
+        "title": "THEOBROMA CACAO MONOGRAPH - Yantra Herbs"
+      }
+    ]
+  },
+  {
+    "common_name": "Devil's club",
+    "latin": "Oplopanax horridus",
+    "origin": "new_world",
+    "temperature": "warming",
+    "temperature_degree": 2,
+    "temperature_note": "Kloos (via Herbal Academy): 'slightly warming expectorant'; LearningHerbs: 'warming'. Degree set 2 per LearningHerbs, though Kloos says slightly.",
+    "moisture": "drying",
+    "moisture_degree": 1,
+    "moisture_note": "CONFLICT: LearningHerbs 'Energetics: warming, drying' vs grasproot 'Energetics: warming, neutral'. Drying degree 1, confidence inferred; bitter/slightly acrid taste supports mild drying.",
+    "origin_note": "Grows in northern Oregon, Washington, British Columbia, and Alaska; Pacific Northwest rainforest shrub.",
+    "confidence": "inferred",
+    "quotes": [
+      {
+        "claim": "temperature",
+        "text": "Sweet, spicy, saponaceous, and pungent, this plant is a slightly warming expectorant supportive to the adrenal and respiratory systems",
+        "url": "https://theherbalacademy.com/blog/devils-club/",
+        "title": "Adding Devil's Club to your Materia Medica - Herbal Academy"
+      },
+      {
+        "claim": "moisture",
+        "text": "**Energetics:** warming, drying",
+        "url": "https://www.learningherbs.com/blog/devils-club-uses",
+        "title": "Devil's Club Uses and Plant Profile - LearningHerbs"
+      },
+      {
+        "claim": "origin",
+        "text": "It thrives in moist woods, with deep, wet, well-drained soil, and grows in northern Oregon, Washington, British Columbia, and Alaska.",
+        "url": "https://theherbalacademy.com/blog/devils-club/",
+        "title": "Adding Devil's Club to your Materia Medica - Herbal Academy"
+      }
+    ]
+  },
+  {
+    "common_name": "Echinacea",
+    "latin": "Echinacea purpurea / E. angustifolia",
+    "origin": "new_world",
+    "temperature": "cooling",
+    "temperature_degree": 2,
+    "temperature_note": "LearningHerbs: 'energetically cooling in nature and is used for signs of heat'.",
+    "moisture": "drying",
+    "moisture_degree": 1,
+    "moisture_note": "LearningHerbs: 'Because it stimulates body secretions, it is also somewhat drying' \u2014 mild (degree 1).",
+    "origin_note": "Endemic to North America; grew abundantly throughout the eastern states and mid-continent.",
+    "confidence": "documented",
+    "quotes": [
+      {
+        "claim": "temperature",
+        "text": "Echinacea is energetically cooling in nature and is used for signs of heat, most notably with infections.",
+        "url": "https://www.learningherbs.com/blog/echinacea-uses",
+        "title": "Echinacea: An In-Depth Plant Monograph - LearningHerbs"
+      },
+      {
+        "claim": "moisture",
+        "text": "Because it stimulates body secretions, it is also somewhat drying.",
+        "url": "https://www.learningherbs.com/blog/echinacea-uses",
+        "title": "Echinacea: An In-Depth Plant Monograph - LearningHerbs"
+      },
+      {
+        "claim": "origin",
+        "text": "Echinacea is endemic to North America. Before it was over-harvested, it grew abundantly throughout the eastern states and the middle of the continent.",
+        "url": "https://www.learningherbs.com/blog/echinacea-uses",
+        "title": "Echinacea: An In-Depth Plant Monograph - LearningHerbs"
+      }
+    ]
+  },
+  {
+    "common_name": "Goldenseal",
+    "latin": "Hydrastis canadensis",
+    "origin": "new_world",
+    "temperature": "cooling",
+    "temperature_degree": 3,
+    "temperature_note": "LearningHerbs: 'In Western Herbalism, Goldenseal is bitter, cold, and astringent' \u2014 cold, degree 3.",
+    "moisture": "drying",
+    "moisture_degree": 2,
+    "moisture_note": "LearningHerbs: 'As an astringent herb, it tones and tightens mucous membranes'; Cook: arrests undue mucous discharges.",
+    "origin_note": "Native to North America (eastern deciduous forests).",
+    "confidence": "documented",
+    "quotes": [
+      {
+        "claim": "temperature",
+        "text": "In Western Herbalism, Goldenseal is bitter, cold, and astringent.",
+        "url": "https://www.learningherbs.com/blog/goldenseal-uses",
+        "title": "Goldenseal: An In-Depth Plant Monograph - LearningHerbs"
+      },
+      {
+        "claim": "moisture",
+        "text": "As an astringent herb, it tones and tightens mucous membranes.",
+        "url": "https://www.learningherbs.com/blog/goldenseal-uses",
+        "title": "Goldenseal: An In-Depth Plant Monograph - LearningHerbs"
+      },
+      {
+        "claim": "origin",
+        "text": "native to North America. It may be distinguished by its thick, yellow knotted",
+        "url": "https://en.wikipedia.org/wiki/Hydrastis_canadensis",
+        "title": "Hydrastis canadensis - Wikipedia"
       }
     ]
   },
@@ -816,12 +546,255 @@
     ]
   },
   {
+    "common_name": "Oregon grape",
+    "latin": "Berberis aquifolium",
+    "origin": "new_world",
+    "temperature": "cooling",
+    "temperature_degree": 2,
+    "temperature_note": "LearningHerbs: 'The roots are both cooling and drying and are often used to release heat'.",
+    "moisture": "drying",
+    "moisture_degree": 2,
+    "moisture_note": "LearningHerbs: bitter/sour roots 'end result is the loss of fluid, which makes most bitter and sour herbs drying in a constitutional sense'.",
+    "origin_note": "Native of the western United States, Colorado to the Pacific coast, abundant in Oregon and northern California.",
+    "confidence": "documented",
+    "quotes": [
+      {
+        "claim": "temperature",
+        "text": "The roots are both cooling and drying and are often used to release heat in both acute and chronic conditions.",
+        "url": "https://www.learningherbs.com/blog/oregon-grape-uses",
+        "title": "Oregon Grape: An In-Depth Plant Monograph - LearningHerbs"
+      },
+      {
+        "claim": "moisture",
+        "text": "the end result is the loss of fluid, which makes most bitter and sour herbs drying in a constitutional sense.",
+        "url": "https://www.learningherbs.com/blog/oregon-grape-uses",
+        "title": "Oregon Grape: An In-Depth Plant Monograph - LearningHerbs"
+      },
+      {
+        "claim": "origin",
+        "text": "native of the western section of the United States. It grows from Colorado to the Pacific Ocean, and is especially abundant in Oregon",
+        "url": "https://www.henriettes-herb.com/eclectic/kings/berberis-aqui.html",
+        "title": "Berberis (Mahonia) Aquifolium - King's American Dispensatory"
+      }
+    ]
+  },
+  {
+    "common_name": "Osha",
+    "latin": "Ligusticum porteri",
+    "origin": "new_world",
+    "temperature": "warming",
+    "temperature_degree": 2,
+    "temperature_note": "Tilgner (ND): 'Tendencies: Drying, warming'; grasproot database: 'Energetics warming, drying'.",
+    "moisture": "drying",
+    "moisture_degree": 2,
+    "moisture_note": "Tilgner (ND): 'Drying, warming'; Moore's specific indications picture dry fevers, dry hot mucosa.",
+    "origin_note": "Native to the Rocky Mountain region of western North America.",
+    "confidence": "documented",
+    "quotes": [
+      {
+        "claim": "temperature",
+        "text": "**Taste/smell**: Aromatic. **Tendencies**: Drying, warming.",
+        "url": "https://youarethehealer.org/herbal-medicine/herbs-a-z/listed-by-common-name/osha-ligusticum-porteri/",
+        "title": "Osha - Ligusticum porteri - You Are The Healer (Sharol Tilgner, ND)"
+      },
+      {
+        "claim": "moisture",
+        "text": "**Tendencies**: Drying, warming.",
+        "url": "https://youarethehealer.org/herbal-medicine/herbs-a-z/listed-by-common-name/osha-ligusticum-porteri/",
+        "title": "Osha - Ligusticum porteri - You Are The Healer (Sharol Tilgner, ND)"
+      },
+      {
+        "claim": "origin",
+        "text": "Native to the Rocky Mountain region of western North America (Colorado, New Mexico, Utah, Arizona)",
+        "url": "https://grasproot.com/herbs/osha",
+        "title": "Osha: Benefits, Side Effects, Interactions & Dosage \u2014 Grasproot"
+      }
+    ]
+  },
+  {
+    "common_name": "Papaya",
+    "latin": "Carica papaya",
+    "origin": "new_world",
+    "temperature": "warming",
+    "temperature_degree": 1,
+    "temperature_note": "Ripe fruit classified as warming/moist by Grasproot and Medicine Traditions; Bountiful Herbs Ayurvedic notes ripe fruit is mildly heating (ushna). CONFLICT: Florida School lists 'Temperature: Neutral' and Herbalgram (Mars) describes 'cooling to neutral energy.' Weighted warming for ripe fruit due to Ayurvedic ushna and two Western materia medicas; degree 1 (mild) to reflect the neutral/cooling counter-traditions.",
+    "moisture": "moistening",
+    "moisture_degree": 2,
+    "moisture_note": "Grasproot, Medicine Traditions, Florida School, and Bountiful Herbs all describe ripe papaya as moist/unctuous; the unripe fruit, latex, and seed are dry/sharp, but the standard food/medicinal part is moistening.",
+    "origin_note": "Native to tropical America; first domesticated in Mesoamerica (southern Mexico and Central America).",
+    "confidence": "inferred",
+    "quotes": [
+      {
+        "claim": "temperature",
+        "text": "**Virya:** ushna (heating), the ripe fruit mildly so.",
+        "url": "https://www.bountifulherbs.org/plants/papaya",
+        "title": "Papaya (Carica papaya): uses, energetics, safety and dosing | Bountiful Herbs"
+      },
+      {
+        "claim": "temperature",
+        "text": "tastes sweet with musky undertones and is also considered bitter with cooling to neutral energy.",
+        "url": "https://www.herbalgram.org/resources/herbclip/herbclip-news/2013/papaya-the-angels-fruit/",
+        "title": "Papaya \u2013 The Angels' Fruit - HerbalGram"
+      },
+      {
+        "claim": "moisture",
+        "text": "Moisture: Moist",
+        "url": "https://www.holisticlivingschool.org/2021/09/01/papaya-plant-of-the-month-september/",
+        "title": "Papaya - Florida School of Holistic Living"
+      },
+      {
+        "claim": "origin",
+        "text": "Native to tropical regions in the Americas, papaya originates from southern Mexico and Central America.",
+        "url": "https://en.wikipedia.org/wiki/Papaya",
+        "title": "Papaya - Wikipedia"
+      }
+    ]
+  },
+  {
+    "common_name": "Passionflower",
+    "latin": "Passiflora incarnata",
+    "origin": "new_world",
+    "temperature": "cooling",
+    "temperature_degree": 1,
+    "temperature_note": "LearningHerbs (Rosalee de la For\u00eat): 'It is slightly cooling (although some herbalists consider it neutral)'. Her own summary field lists 'Energetics: neutral' \u2014 slight cooling at best (degree 1).",
+    "moisture": "drying",
+    "moisture_degree": 1,
+    "moisture_note": "Rosalee: 'and slightly drying (again, close to neutral)' \u2014 degree 1. CONFLICT: the same article's field says neutral.",
+    "origin_note": "The wild maypop is a vine native to the southeastern United States extending into the central US.",
+    "confidence": "inferred",
+    "quotes": [
+      {
+        "claim": "temperature",
+        "text": "passionflower is fairly neutral. It has a slightly bitter taste. It is slightly cooling (although some herbalists consider it neutral)",
+        "url": "https://www.learningherbs.com/blog/passionflower-uses",
+        "title": "Passionflower: An In-Depth Plant Monograph - LearningHerbs"
+      },
+      {
+        "claim": "moisture",
+        "text": "It is slightly cooling (although some herbalists consider it neutral) and slightly drying (again, close to neutral).",
+        "url": "https://www.learningherbs.com/blog/passionflower-uses",
+        "title": "Passionflower: An In-Depth Plant Monograph - LearningHerbs"
+      },
+      {
+        "claim": "origin",
+        "text": "The wild maypop is an aggressive vine native to the southeastern United States extending into the central US",
+        "url": "https://en.wikipedia.org/wiki/Passiflora_incarnata",
+        "title": "Passiflora incarnata - Wikipedia"
+      }
+    ]
+  },
+  {
+    "common_name": "Pleurisy root",
+    "latin": "Asclepias tuberosa",
+    "origin": "new_world",
+    "temperature": "cooling",
+    "temperature_degree": 2,
+    "temperature_note": "Herbal Reality: 'cooling and moistening... suited to hot and dry ailments'; Felter: softening/moistening reduces fever heat. CONFLICT: candidate list guessed warm & drying, but Eclectic and modern sources agree on cooling.",
+    "moisture": "moistening",
+    "moisture_degree": 2,
+    "moisture_note": "Herbal Reality: 'cooling and moistening'; Felter: 'By softening and moistening the skin, temperature is safely reduced'.",
+    "origin_note": "Native to south east Canada, through most states in North America, and Mexico.",
+    "confidence": "documented",
+    "quotes": [
+      {
+        "claim": "temperature",
+        "text": "Pleurisy root is cooling and moistening, suited to hot and dry ailments, particularly conditions in the lungs",
+        "url": "https://www.herbalreality.com/herb/pleurisy-root/",
+        "title": "Pleurisy Root: Medicinal Benefits, Safety, Uses | Herbal Reality"
+      },
+      {
+        "claim": "moisture",
+        "text": "By softening and moistening the skin, temperature is safely reduced.",
+        "url": "https://www.henriettes-herb.com/eclectic/felter/asclepias-tube.html",
+        "title": "Asclepias Tuberosa - Felter's Materia Medica"
+      },
+      {
+        "claim": "origin",
+        "text": "Pleurisy root is native to south east Canada, and through most states in North America, and Mexico",
+        "url": "https://www.herbalreality.com/herb/pleurisy-root/",
+        "title": "Pleurisy Root: Medicinal Benefits, Safety, Uses | Herbal Reality"
+      }
+    ]
+  },
+  {
+    "common_name": "Prickly ash",
+    "latin": "Zanthoxylum americanum",
+    "origin": "new_world",
+    "temperature": "warming",
+    "temperature_degree": 2,
+    "temperature_note": "Cook: 'pungent and heating... leaves behind a warm impression'; Herbal Reality: 'warming and stimulating'; Yarnell (ND): warming effect.",
+    "moisture": "drying",
+    "moisture_degree": 2,
+    "moisture_note": "LearningHerbs monograph: 'Energetics: Warming, drying'; grasproot: warming herb for cold stagnant patterns.",
+    "origin_note": "Native to central and eastern portions of the United States and Canada.",
+    "confidence": "documented",
+    "quotes": [
+      {
+        "claim": "temperature",
+        "text": "It is much more pungent and heating than zingiber, and much less so than capsicum;",
+        "url": "https://www.henriettes-herb.com/eclectic/cook/XANTHOXYLUM_FRAXINEUM.htm",
+        "title": "Xanthoxylum Fraxineum - Cook's Physiomedical Dispensatory"
+      },
+      {
+        "claim": "temperature",
+        "text": "Prickly ash is a warming and stimulating North American herb",
+        "url": "https://www.herbalreality.com/herb/prickly-ash/",
+        "title": "Prickly Ash: Medicinal Benefits, Safety, Uses | Herbal Reality"
+      },
+      {
+        "claim": "moisture",
+        "text": "**Energetics:** Warming, drying",
+        "url": "https://www.learningherbs.com/blog/prickly-ash-uses",
+        "title": "Prickly Ash Uses and Plant Monograph - LearningHerbs"
+      },
+      {
+        "claim": "origin",
+        "text": "is an aromatic shrub or small tree native to central and eastern portions of the United States and Canada.",
+        "url": "https://en.wikipedia.org/wiki/Zanthoxylum_americanum",
+        "title": "Zanthoxylum americanum - Wikipedia"
+      }
+    ]
+  },
+  {
+    "common_name": "Prickly pear",
+    "latin": "Opuntia spp.",
+    "origin": "new_world",
+    "temperature": "cooling",
+    "temperature_degree": 2,
+    "temperature_note": "LearningHerbs monograph: 'Energetics: cooling, moistening'; grasproot: 'Cooling, moistening, and mucilaginous'.",
+    "moisture": "moistening",
+    "moisture_degree": 2,
+    "moisture_note": "Grasproot: nopal 'cooling, moistening, and mucilaginous' \u2014 water element, draws moisture into dry inflamed conditions.",
+    "origin_note": "Prickly pear cactus domesticated in central Mexico 8,000-9,000 years ago; Opuntia is native to the Americas.",
+    "confidence": "documented",
+    "quotes": [
+      {
+        "claim": "temperature",
+        "text": "cooling, moistening",
+        "url": "https://www.learningherbs.com/blog/prickly-pear-uses",
+        "title": "Prickly Pear Uses and Plant Monograph - LearningHerbs"
+      },
+      {
+        "claim": "moisture",
+        "text": "Cooling, moistening, and mucilaginous.",
+        "url": "https://grasproot.com/herbs/nopal",
+        "title": "Nopal (Prickly Pear) - Grasproot"
+      },
+      {
+        "claim": "origin",
+        "text": "Between 8,000 and 9,000 years ago, the Opuntia prickly pear cactus was domesticated in central Mexico",
+        "url": "https://en.wikipedia.org/wiki/Opuntia",
+        "title": "Opuntia - Wikipedia"
+      }
+    ]
+  },
+  {
     "common_name": "Red root",
     "latin": "Ceanothus americanus",
     "origin": "new_world",
     "temperature": "cooling",
     "temperature_degree": 1,
-    "temperature_note": "Dr. Christopher Hobbs: 'a temperature of COOLING'; grasproot: 'cooling, drying'. CONFLICT: Cook calls it a 'mild stimulating astringent' and one herbalist blog reads 'neutral-warm/dry' — cooling weighted (Hobbs + grasproot). Degree 1, inferred.",
+    "temperature_note": "Dr. Christopher Hobbs: 'a temperature of COOLING'; grasproot: 'cooling, drying'. CONFLICT: Cook calls it a 'mild stimulating astringent' and one herbalist blog reads 'neutral-warm/dry' \u2014 cooling weighted (Hobbs + grasproot). Degree 1, inferred.",
     "moisture": "drying",
     "moisture_degree": 2,
     "moisture_note": "Cook: 'a mild stimulating astringent'; grasproot: astringent action 'can slow bowel motility and dry intestinal secretions'.",
@@ -845,6 +818,273 @@
         "text": "forming dense rounded clumps in dry open woodlands, prairies, and rocky hillsides throughout eastern and central North America",
         "url": "https://grasproot.com/herbs/red-root",
         "title": "Red Root - Grasproot"
+      }
+    ]
+  },
+  {
+    "common_name": "Sassafras",
+    "latin": "Sassafras albidum",
+    "origin": "new_world",
+    "temperature": "warming",
+    "temperature_degree": 2,
+    "temperature_note": "Cook: bark 'aromatic and warming'; King's: 'Sassafras is a warm, aromatic stimulant'.",
+    "moisture": "drying",
+    "moisture_degree": 2,
+    "moisture_note": "Only grasproot states drying explicitly ('Energetics warming, drying'); classical sources describe a warm aromatic stimulant-diaphoretic, a class that is drying in Western energetics. Moisture confidence inferred.",
+    "origin_note": "Native to eastern North America.",
+    "confidence": "inferred",
+    "quotes": [
+      {
+        "claim": "temperature",
+        "text": "The inner bark of the trunk, and especially the bark of the root, is aromatic and warming, with a pleasant taste peculiar to itself.",
+        "url": "https://www.henriettes-herb.com/eclectic/cook/SASSAFRAS_OFFICINALE.htm",
+        "title": "Sassafras officinale. Sassafras. | Henriette's Herbal Homepage"
+      },
+      {
+        "claim": "temperature",
+        "text": "Sassafras is a warm, aromatic stimulant, alterative, diaphoretic, and diuretic.",
+        "url": "https://www.henriettes-herb.com/eclectic/kings/sassafras.html",
+        "title": "Sassafras - King's American Dispensatory"
+      },
+      {
+        "claim": "moisture",
+        "text": "Energeticswarming, drying",
+        "url": "https://grasproot.com/herbs/sassafras",
+        "title": "Sassafras - Grasproot"
+      },
+      {
+        "claim": "origin",
+        "text": "While native to North America, it is significant to the economic, medical, and cultural history of both Europe and North America.",
+        "url": "https://en.wikipedia.org/wiki/Sassafras_albidum",
+        "title": "Sassafras albidum - Wikipedia"
+      }
+    ]
+  },
+  {
+    "common_name": "Saw palmetto",
+    "latin": "Serenoa repens",
+    "origin": "new_world",
+    "temperature": "warming",
+    "temperature_degree": 2,
+    "temperature_note": "LearningHerbs monograph (Christa Sinadinos): 'Energetics: warm, moistening (unctuous)'. CONFLICT: candidate list guessed cool & drying; Bountiful Herbs tags read 'Warming Drying'. Sinadinos (25-yr clinician) weighted for the warm/moist reading of the unctuous, sweet, umami berries.",
+    "moisture": "moistening",
+    "moisture_degree": 2,
+    "moisture_note": "Sinadinos: 'moistening (unctuous)' \u2014 oily/demulcent berry; Bountiful Herbs reads drying (conflict noted). Confidence inferred.",
+    "origin_note": "Long-lived shrubby palm endemic to the southeastern U.S.",
+    "confidence": "inferred",
+    "quotes": [
+      {
+        "claim": "temperature",
+        "text": "warm, moistening (unctuous)",
+        "url": "https://www.learningherbs.com/blog/saw-palmetto-uses",
+        "title": "Saw Palmetto: An In-Depth Plant Monograph - LearningHerbs"
+      },
+      {
+        "claim": "moisture",
+        "text": "moistening (unctuous)",
+        "url": "https://www.learningherbs.com/blog/saw-palmetto-uses",
+        "title": "Saw Palmetto: An In-Depth Plant Monograph - LearningHerbs"
+      },
+      {
+        "claim": "origin",
+        "text": "Saw palmetto is a long-lived, shrubby palm endemic to the southeastern U.S.",
+        "url": "https://www.learningherbs.com/blog/saw-palmetto-uses",
+        "title": "Saw Palmetto: An In-Depth Plant Monograph - LearningHerbs"
+      }
+    ]
+  },
+  {
+    "common_name": "Slippery elm",
+    "latin": "Ulmus rubra",
+    "origin": "new_world",
+    "temperature": "cooling",
+    "temperature_degree": 2,
+    "temperature_note": "Herbal Reality: 'cooling and moistening demulcent properties'.",
+    "moisture": "moistening",
+    "moisture_degree": 2,
+    "moisture_note": "Cook: inner bark 'very mucilaginous... acts soothingly upon all mucous membranes' (demulcent = moistening).",
+    "origin_note": "Small tree native to northern parts of America (eastern North America).",
+    "confidence": "documented",
+    "quotes": [
+      {
+        "claim": "temperature",
+        "text": "The cooling and moistening demulcent properties are largely due to the high levels of mucilage found in the bark",
+        "url": "https://www.herbalreality.com/herb/slippery-elm/",
+        "title": "Slippery Elm: Medicinal Benefits, Safety, Uses | Herbal Reality"
+      },
+      {
+        "claim": "moisture",
+        "text": "The inner bark is of a sweetish taste, mild odor, very mucilaginous, and slightly nutritious.",
+        "url": "https://www.henriettes-herb.com/eclectic/cook/ULMUS_FULVA.htm",
+        "title": "Ulmus Fulva - Cook's Physiomedical Dispensatory"
+      },
+      {
+        "claim": "origin",
+        "text": "The elm is a small tree native to Northern parts of America, but is now naturalised across Europe.",
+        "url": "https://www.herbalreality.com/herb/slippery-elm/",
+        "title": "Slippery Elm: Medicinal Benefits, Safety, Uses | Herbal Reality"
+      }
+    ]
+  },
+  {
+    "common_name": "Vanilla",
+    "latin": "Vanilla planifolia",
+    "origin": "new_world",
+    "temperature": "warming",
+    "temperature_degree": 1,
+    "temperature_note": "Sources consistently describe vanilla as warming/warm. Artemis lists 'warming temperature'; Henriette's Sayre (1917) notes 'taste warm'; Sunlight Experiment calls it a 'warming aromatic'. Degree 1 (mildly warming).",
+    "moisture": "neutral",
+    "moisture_degree": 0,
+    "moisture_note": "Sources conflict: Medicine Traditions lists 'Warm, dry' while Orion Wellness lists 'moistening' and Artemis/Moss list 'neutral'. Resolution: neutral (degree 0) as a midpoint; confidence inferred due to moisture conflict.",
+    "origin_note": "Native to Mexico, Central America, Colombia, and Brazil; first cured by the Totonac people of Mexico's Gulf coast and used by Aztecs as tlilxochitl ('black flower').",
+    "confidence": "inferred",
+    "quotes": [
+      {
+        "claim": "temperature",
+        "text": "Vanilla planifolia has a warming temperature and neutral moisture energetics.",
+        "url": "https://herbs.artemis-temple.com/monographs/vanilla-planifolia/",
+        "title": "Vanilla planifolia \u2013 Artemis Herbal Remedies Database"
+      },
+      {
+        "claim": "temperature",
+        "text": "taste warm, aromatic, sweetish",
+        "url": "https://www.henriettes-herb.com/eclectic/sayre/vanilla.html",
+        "title": "87. Vanilla, N. F. Vanilla. | Henriette's Herbal Homepage"
+      },
+      {
+        "claim": "temperature",
+        "text": "In Western herbal practice it is a warming aromatic taken to settle the digestion and ease wind.",
+        "url": "https://thesunlightexperiment.com/herb/vanilla/",
+        "title": "Vanilla (Vanilla planifolia) Herbal Monograph | TSE"
+      },
+      {
+        "claim": "moisture",
+        "text": "Temperature & Taste: Warm, dry.",
+        "url": "https://www.medicinetraditions.com/vanilla/",
+        "title": "Vanilla - Medicine Traditions"
+      },
+      {
+        "claim": "moisture",
+        "text": "Warming, moistening, sweet-aromatic",
+        "url": "https://theorionwellness.com/blogs/herbal-library/vanilla",
+        "title": "Vanilla - Orion Wellness"
+      },
+      {
+        "claim": "moisture",
+        "text": "Warming, neutral, relaxing",
+        "url": "https://mossherbalism.com/herbs/vanilla/",
+        "title": "Vanilla (Vanilla planifolia): Uses and Cautions"
+      },
+      {
+        "claim": "origin",
+        "text": "Native to the forests of southeastern Mexico and Central America.",
+        "url": "https://mossherbalism.com/herbs/vanilla/",
+        "title": "Vanilla (Vanilla planifolia): Uses and Cautions"
+      },
+      {
+        "claim": "origin",
+        "text": "native to Mexico, Central America, Colombia, and Brazil.",
+        "url": "https://en.wikipedia.org/wiki/Vanilla_planifolia",
+        "title": "Vanilla planifolia - Wikipedia"
+      }
+    ]
+  },
+  {
+    "common_name": "Witch hazel",
+    "latin": "Hamamelis virginiana",
+    "origin": "new_world",
+    "temperature": "cooling",
+    "temperature_degree": 1,
+    "temperature_note": "Herbal Reality key energetics summary: 'Cool, Dry, Tonifying, Astringent' \u2014 cool (degree 1).",
+    "moisture": "drying",
+    "moisture_degree": 2,
+    "moisture_note": "Cook: leaves 'a mild but reliable astringent'; Herbal Reality key energetics: dry/astringent.",
+    "origin_note": "Native to North America, Canada and Mexico.",
+    "confidence": "documented",
+    "quotes": [
+      {
+        "claim": "temperature",
+        "text": "Key energetics summary Cool Dry Tonifying Astringent",
+        "url": "https://www.herbalreality.com/herb/witch-hazel/",
+        "title": "Witch Hazel: Medicinal Benefits, Safety, Uses | Herbal Reality"
+      },
+      {
+        "claim": "moisture",
+        "text": "The _leaves_ of this shrub are a mild but reliable astringent, with gentle tonic qualities.",
+        "url": "https://www.henriettes-herb.com/eclectic/cook/HAMAMELIS_VIRGINIANA.htm",
+        "title": "Hamamelis Virginiana - Cook's Physiomedical Dispensatory"
+      },
+      {
+        "claim": "origin",
+        "text": "Witch hazel is native to North America, Canada and Mexico, and propagated throughout Europe and the UK",
+        "url": "https://www.herbalreality.com/herb/witch-hazel/",
+        "title": "Witch Hazel: Medicinal Benefits, Safety, Uses | Herbal Reality"
+      }
+    ]
+  },
+  {
+    "common_name": "Yerba mansa",
+    "latin": "Anemopsis californica",
+    "origin": "new_world",
+    "temperature": "warming",
+    "temperature_degree": 2,
+    "temperature_note": "Herbal Reality: 'Used as a warming, drying medicine for catarrhal states... stagnant mucous membranes'; Bountiful Herbs tags: warming.",
+    "moisture": "drying",
+    "moisture_degree": 3,
+    "moisture_note": "Herbal Reality: 'Very drying, so unsuitable for long-term use or very high doses'; also tagged astringent and Hot.",
+    "origin_note": "Ancient wetland plant of Mexico and the Southwestern United States.",
+    "confidence": "documented",
+    "quotes": [
+      {
+        "claim": "temperature",
+        "text": "Used as a warming, drying medicine for catarrhal states, wounds, sore throats and stagnant mucous membranes.",
+        "url": "https://www.herbalreality.com/herb/yerba-mansa/",
+        "title": "Yerba Mansa: Medicinal Benefits, Safety, Uses | Herbal Reality"
+      },
+      {
+        "claim": "moisture",
+        "text": "Very drying, so unsuitable for long-term use or very high doses",
+        "url": "https://www.herbalreality.com/herb/yerba-mansa/",
+        "title": "Yerba Mansa: Medicinal Benefits, Safety, Uses | Herbal Reality"
+      },
+      {
+        "claim": "origin",
+        "text": "Yerba mansa is an ancient wetland plant of Mexico and the Southwestern United States, rooted in riparian margins, ci\u00e9negas, alkaline marshes and slow-moving waters.",
+        "url": "https://www.herbalreality.com/herb/yerba-mansa/",
+        "title": "Yerba Mansa: Medicinal Benefits, Safety, Uses | Herbal Reality"
+      }
+    ]
+  },
+  {
+    "common_name": "Yerba santa",
+    "latin": "Eriodictyon californicum",
+    "origin": "new_world",
+    "temperature": "warming",
+    "temperature_degree": 2,
+    "temperature_note": "Artemis Temple Herbs: 'warming and drying in nature'; Bountiful Herbs tags: warming; King's: aromatic, slightly acrid taste.",
+    "moisture": "drying",
+    "moisture_degree": 2,
+    "moisture_note": "Artemis Temple: caution in dry conditions 'due to its drying effects'; Moore used it for humid expectoration.",
+    "origin_note": "Native to western North America, particularly California and Oregon.",
+    "confidence": "documented",
+    "quotes": [
+      {
+        "claim": "temperature",
+        "text": "Yerba Santa is considered warming and drying in nature.",
+        "url": "https://herbs.artemis-temple.com/monographs/eriodictyon-californicum/",
+        "title": "Eriodictyon californicum monograph - Artemis Temple Herbs"
+      },
+      {
+        "claim": "moisture",
+        "text": "Caution is advised in individuals with dry or inflammatory conditions due to its drying effects.",
+        "url": "https://herbs.artemis-temple.com/monographs/eriodictyon-californicum/",
+        "title": "Eriodictyon californicum monograph - Artemis Temple Herbs"
+      },
+      {
+        "claim": "origin",
+        "text": "This woody shrub is native to western North America, particularly California, Oregon, and Nevada.",
+        "url": "https://herbs.artemis-temple.com/monographs/eriodictyon-californicum/",
+        "title": "Eriodictyon californicum monograph - Artemis Temple Herbs"
       }
     ]
   }

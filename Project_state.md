@@ -1,6 +1,6 @@
 # Project State: Botanical Energetics Chart
 
-> **Last updated:** 2026-12-13
+> **Last updated:** 2026-12-14
 > **Current phase:** build
 > **Overall health:** green
 
@@ -14,12 +14,14 @@ moistening (left) → drying (right).
 
 ## 2. Current Status
 ### Done
-- [x] Research: 53 records (28 old world / 25 new world), 192 source extracts, 180+ verbatim quotes
+- [x] Research: 71 records (42 old world / 29 new world), 313 source extracts, 280+ verbatim quotes
 - [x] Mechanical verification: 0 problems (quote substrings, structure, URL policy, dupes)
-- [x] data/botanicals.csv compiled (53 rows)
-- [x] Chart rendered + vision QC passed (53 labels legible, leader lines, round 2)
+- [x] data/botanicals.csv compiled (71 rows)
+- [x] Chart rendered + vision QC passed (71 labels legible, leader lines, round 2)
 - [x] README.md (Phosphorus voice)
 - [x] GitHub repo created + pushed: drwjkirkpatrick-web/botanical-energetics (public, main)
+- [x] Medicinal culinary botanicals added: onion, damasc rose, celery, turmeric, cardamom, coriander, cumin, fennel, mustard, nutmeg, parsley, saffron, dill, star anise (old world); cocoa, vanilla, allspice, papaya (new world)
+- [x] Grounded-citations ledger populated with all cited URLs
 
 ### In Progress
 - [ ] (none)
@@ -41,19 +43,23 @@ moistening (left) → drying (right).
 - **Risk:** Warm-moist quadrant may be thin (esp. new world) → report honestly, don't force.
 
 ## 5. Next Step (only ONE)
-> **Next:** Walker reviews the chart; push to origin main (GitHub repo not yet created).
+> **Next:** Push updated 71-botanical chart to origin main.
 
 ## 6. Environment & Tooling Notes
 - Runtime: /usr/bin/python3.10; matplotlib 3.5.1; git 2.34.1
-- Skills: project-state-management, grounded-citations, clinical-reference-databases, remedy_personality_picker (Phosphorus for README)
-- Subagent transcripts: ~/.hermes/cache/delegation/live/deleg_3ff3cfa5/task-{0,1}.log
+- Skills: project-state-management, grounded-citations, clinical-reference-databases, remedy_personality_picker (Phosphorus for README), botanical-energetics
+- Subagent transcripts: ~/.hermes/cache/delegation/live/deleg_bcaa1852/task-{0-5}.log, deleg_b2cc241b/task-{0-5}.log, deleg_e2bfec99/task-{0-3}.log, deleg_d8f31b22/task-{0-1}.log
 - GitHub: drwjkirkpatrick-web, branch main; Walker pushes after commits
+- Grounded-citations ledger: ~/.hermes/cache/citations/botanical_additions_ledger.json
 
 ## 7. Recent Session Log
 - 2026-12-13: Project created; scaffolded; research dispatched to 2 parallel subagents.
 - 2026-12-13: Chart script verified (synthetic CSV + vision QC; 4 layout bugs fixed); subagents mid-research, 168 source extracts saved.
 - 2026-12-13: Research returned (53 records, 0 verification problems); CSV compiled; chart QC-passed round 2 (leader lines); README written.
 - 2026-12-13: gh token re-authorized via device flow; repo created and pushed to drwjkirkpatrick-web/botanical-energetics (public, main @ f56e1e7).
+- 2026-12-14: Searched global-recipe-db ingredient lists for culinary botanicals with clinical use in botanical medicine; dispatched subagents to research 18 additions (14 old world, 4 new world).
+- 2026-12-14: Merged 18 new records with verbatim quotes + extracts; verify_and_compile.py passed (71 rows, 0 problems); chart regenerated and vision QC passed.
+- 2026-12-14: Populated grounded-citations ledger with 105 source URLs for the new botanical records.
 
 ## 8. References
 - Skill: research/grounded-citations (quote-provenance rules for subagent records)
