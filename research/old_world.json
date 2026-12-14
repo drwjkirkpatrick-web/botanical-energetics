@@ -1617,6 +1617,39 @@
     ]
   },
   {
+    "common_name": "Sage",
+    "latin": "Salvia officinalis",
+    "origin": "old_world",
+    "temperature": "warming",
+    "temperature_degree": 2,
+    "temperature_note": "At Charlemagne's Behest: warm and dry, generally second degree; a classic corrective for cool, damp, phlegmatic states.",
+    "moisture": "drying",
+    "moisture_degree": 2,
+    "moisture_note": "Second-degree dryness and astringency; takes up excess moisture and tightens lax tissue.",
+    "origin_note": "Native to the northern Mediterranean; cultivated worldwide.",
+    "confidence": "documented",
+    "quotes": [
+      {
+        "claim": "temperature",
+        "text": "Sage is warm and dry, generally put in the second degree for both.",
+        "url": "https://atcharlemagnesbehest.com/salvia-officinalis-l-monograph",
+        "title": "Salvia officinalis L. ~ Garden Sage Monograph"
+      },
+      {
+        "claim": "moisture",
+        "text": "Dry, second degree, and astringent: takes up excess moisture and tightens what has gone slack",
+        "url": "https://atcharlemagnesbehest.com/salvia-officinalis-l-monograph",
+        "title": "Salvia officinalis L. ~ Garden Sage Monograph"
+      },
+      {
+        "claim": "origin",
+        "text": "native to the Mediterranean region",
+        "url": "https://en.wikipedia.org/wiki/Salvia_officinalis",
+        "title": "Salvia officinalis - Wikipedia"
+      }
+    ]
+  },
+  {
     "common_name": "Shatavari",
     "latin": "Asparagus racemosus",
     "origin": "old_world",
